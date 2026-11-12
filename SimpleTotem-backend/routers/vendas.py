@@ -153,7 +153,7 @@ def inicia_transacao(
     cupom = req.cupom or datetime.now().strftime("%Y%m%d%H%M%S")
 
     # 4. CNPJ do estabelecimento para ConfiguraIntSiTefInterativoEx
-    empresa = db.query(Empresa).first()
+    empresa = api_session.empresa_atual(db)
     cnpj_estabelecimento = (empresa.cpf_cnpj or "") if empresa else ""
 
     # 5. Mapear método de pagamento para código SiTef

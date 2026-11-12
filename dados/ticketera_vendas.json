@@ -781,5 +781,526 @@
       },
       "aviso_fiscal": null
     }
+  },
+  "c78dba91-2358-46e1-b72c-fc01ca530829": {
+    "estado": "ok",
+    "inicio": "2026-10-28T14:14:30.821129+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 4,
+        "codigo_senha": "004",
+        "status": "pago",
+        "total": 3.69
+      },
+      "tickets": [
+        {
+          "id": "5fececd0-df43-450e-a936-d833396d2dfa",
+          "id_produto": 1,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "cupom_fiscal": {
+        "erro_cupom_fiscal": true,
+        "mensagem_erro": "Inscrição Estadual (IE) da empresa não cadastrada. Preencha o campo IE na configuração da empresa ou informe \"ISENTO\" se a empresa for isenta."
+      },
+      "aviso_fiscal": "Falha ao Emitir Cupom Fiscal"
+    }
+  },
+  "20e8c99b-8919-44d4-bb53-58ea3deb52db": {
+    "estado": "ok",
+    "inicio": "2026-10-28T14:19:38.218230+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 5,
+        "codigo_senha": "005",
+        "status": "pago",
+        "total": 3.69
+      },
+      "tickets": [
+        {
+          "id": "9d774bef-b2c2-478e-b1c8-37b63a255226",
+          "id_produto": 4,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "cupom_fiscal": {
+        "erro_cupom_fiscal": true,
+        "mensagem_erro": "Inscrição Estadual (IE) da empresa não cadastrada. Preencha o campo IE na configuração da empresa ou informe \"ISENTO\" se a empresa for isenta."
+      },
+      "aviso_fiscal": "Falha ao Emitir Cupom Fiscal"
+    }
+  },
+  "cc8dc868-9eaf-4dd1-9bd8-c2d2dabce86a": {
+    "estado": "ok",
+    "inicio": "2026-10-28T15:26:00.416836+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 12,
+        "codigo_senha": "012",
+        "status": "pago",
+        "total": 740.6
+      },
+      "tickets": [
+        {
+          "id": "ca9ab426-f1d2-49c8-a35f-a7d5d245af2d",
+          "id_produto": 57,
+          "tipo_ticket": "A",
+          "quantidade": "14.000"
+        }
+      ],
+      "cupom_fiscal": {
+        "erro_cupom_fiscal": true,
+        "mensagem_erro": "Inscrição Estadual (IE) da empresa não cadastrada. Preencha o campo IE na configuração da empresa ou informe \"ISENTO\" se a empresa for isenta."
+      },
+      "aviso_fiscal": "Falha ao Emitir Cupom Fiscal"
+    }
+  },
+  "e8c08afc-fa9b-4eb7-9c5e-c3633ae21384": {
+    "estado": "ok",
+    "inicio": "2026-10-28T19:44:44.211464+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 13,
+        "codigo_senha": "013",
+        "status": "pago",
+        "total": 7.38
+      },
+      "tickets": [
+        {
+          "id": "3e6b02c1-a42d-423d-bd00-fb18cec75866",
+          "id_produto": 4,
+          "tipo_ticket": "A",
+          "quantidade": "2.000"
+        }
+      ]
+    }
+  },
+  "c05b846e-fae7-4fc7-b0c4-dc6e3abb6f05": {
+    "estado": "ok",
+    "inicio": "2026-10-28T19:54:40.272174+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 14,
+        "codigo_senha": "014",
+        "status": "pago",
+        "total": 11.07
+      },
+      "tickets": [
+        {
+          "id": "ef7f2ee8-33e1-47f3-a573-d75662ea06a0",
+          "id_produto": 1,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        },
+        {
+          "id": "37c14069-72ad-40a8-b036-421a0d20d65f",
+          "id_produto": 10,
+          "tipo_ticket": "A",
+          "quantidade": "2.000"
+        }
+      ]
+    }
+  },
+  "d9683139-3244-4a78-8465-e0b34d0bb592": {
+    "estado": "ok",
+    "inicio": "2026-10-28T19:57:14.908000+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 15,
+        "codigo_senha": "015",
+        "status": "pago",
+        "total": 3.69
+      },
+      "tickets": [
+        {
+          "id": "df468da0-9305-4558-8c70-ce7122e72ba9",
+          "id_produto": 4,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ]
+    }
+  },
+  "e91c1fd4-e3f6-4922-977d-b13f8b3f1d00": {
+    "estado": "ok",
+    "inicio": "2026-10-28T20:00:37.455864+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 16,
+        "codigo_senha": "016",
+        "status": "pago",
+        "total": 3.69
+      },
+      "tickets": [
+        {
+          "id": "de73b0d9-692a-4741-abee-a3951c388052",
+          "id_produto": 4,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ]
+    }
+  },
+  "33db0232-4d26-4335-b1ec-c31a82ffdb87": {
+    "estado": "ok",
+    "inicio": "2026-10-29T13:07:28.584861+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 17,
+        "codigo_senha": "017",
+        "status": "pago",
+        "total": 40.44
+      },
+      "tickets": [
+        {
+          "id": "e0250c8d-a5c8-4c56-8d60-9729db37ca34",
+          "id_produto": 59,
+          "tipo_ticket": "A",
+          "quantidade": "3.000"
+        },
+        {
+          "id": "c1d3e675-fdfd-434d-86a8-2c3cddc9a887",
+          "id_produto": 68,
+          "tipo_ticket": "A",
+          "quantidade": "3.000"
+        }
+      ]
+    }
+  },
+  "fc99d0eb-2acb-4f12-b992-b49c00e54e01": {
+    "estado": "ok",
+    "inicio": "2026-10-29T14:20:28.319689+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 18,
+        "codigo_senha": "018",
+        "status": "pago",
+        "total": 62.89
+      },
+      "tickets": [
+        {
+          "id": "77db769b-e125-416c-bbf5-6cd807f87e8a",
+          "id_produto": 57,
+          "tipo_ticket": "I",
+          "quantidade": "1.000"
+        },
+        {
+          "id": "1a74f9de-5bda-4340-a7b9-e2cbe5dc53ae",
+          "id_produto": 84,
+          "tipo_ticket": "I",
+          "quantidade": "1.000"
+        }
+      ]
+    }
+  },
+  "a6cfa4b5-8952-4c89-a07b-23e337e03caa": {
+    "estado": "ok",
+    "inicio": "2026-10-29T14:21:37.387618+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 19,
+        "codigo_senha": "019",
+        "status": "pago",
+        "total": 17.97
+      },
+      "tickets": [
+        {
+          "id": "7a76ff6c-d150-4d76-aceb-1fa683126563",
+          "id_produto": 87,
+          "tipo_ticket": "I",
+          "quantidade": "1.000"
+        },
+        {
+          "id": "856f4073-4a7f-4751-b01d-730d7170c6b8",
+          "id_produto": 87,
+          "tipo_ticket": "I",
+          "quantidade": "1.000"
+        },
+        {
+          "id": "908bc508-d8bf-4a38-9848-3605eafb854d",
+          "id_produto": 87,
+          "tipo_ticket": "I",
+          "quantidade": "1.000"
+        }
+      ]
+    }
+  },
+  "b79d8f81-daf9-4f71-9528-650fd41f608e": {
+    "estado": "ok",
+    "inicio": "2026-10-29T14:24:06.279768+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 20,
+        "codigo_senha": "020",
+        "status": "pago",
+        "total": 31.8
+      },
+      "tickets": []
+    }
+  },
+  "5b1fb097-2047-4d28-95f5-03e16d0fe5bb": {
+    "estado": "ok",
+    "inicio": "2026-10-29T14:33:46.640939+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 21,
+        "codigo_senha": "021",
+        "status": "pago",
+        "total": 1214.67
+      },
+      "tickets": []
+    }
+  },
+  "7747f97a-dfb1-43cf-851b-b0f817229df0": {
+    "estado": "ok",
+    "inicio": "2026-10-29T15:01:40.606556+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 22,
+        "codigo_senha": "022",
+        "status": "pago",
+        "total": 39.9
+      },
+      "tickets": [],
+      "cupom_fiscal": {
+        "erro_cupom_fiscal": true,
+        "codigo": "NFCE_NAO_CONFIGURADA",
+        "mensagem_erro": "Venda registrada, mas sem cupom fiscal. O cupom fiscal não pode ser emitido: A empresa está sem Inscrição Estadual (IE).",
+        "pendencias": [
+          {
+            "codigo": "SEM_IE",
+            "mensagem": "A empresa está sem Inscrição Estadual (IE).",
+            "como_resolver": "Abra Empresas e preencha a IE, ou escreva ISENTO se a empresa for isenta."
+          }
+        ]
+      },
+      "aviso_fiscal": "Venda registrada, mas sem cupom fiscal. O cupom fiscal não pode ser emitido: A empresa está sem Inscrição Estadual (IE)."
+    }
+  },
+  "6aac06aa-0657-4249-a487-5f5890bb14de": {
+    "estado": "ok",
+    "inicio": "2026-10-29T15:05:22.414102+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 23,
+        "codigo_senha": "023",
+        "status": "pago",
+        "total": 44.9
+      },
+      "tickets": [],
+      "cupom_fiscal": {
+        "empresa": {
+          "id": 1,
+          "razao_social": "R. OLIVEIRA MEIRELES LTDA",
+          "fantasia": "DISTRIBUIDORA MEIRELES",
+          "cnpj": "11995656000108",
+          "ie": "13.390.309-5",
+          "crt": "3"
+        },
+        "itens": [
+          {
+            "id_seq": 1,
+            "id_produto": 58,
+            "descproduto": "ESPUMANTE AURORA MOSCATEL 750ML",
+            "unidade": "UN",
+            "codigo_ncm": "22041090",
+            "cfop": "5102",
+            "quantidade": 1,
+            "vlr_unitario": 44.9,
+            "vlr_desconto": 0,
+            "vlr_total": 44.9,
+            "tributos": {
+              "csosn": null,
+              "cst_icms": "00",
+              "aliquota_icms": 0,
+              "reducao_bc": 0,
+              "base_icms": 44.9,
+              "vlr_icms": 0,
+              "cst_pis": "49",
+              "aliquota_pis": 0,
+              "base_pis": 0,
+              "vlr_pis": 0,
+              "cst_cofins": "49",
+              "aliquota_cofins": 0,
+              "base_cofins": 0,
+              "vlr_cofins": 0,
+              "cst_ipi": "99",
+              "aliquota_ipi": 0,
+              "base_ipi": 0,
+              "vlr_ipi": 0,
+              "base_ii": 0,
+              "vlr_ii": 0,
+              "cst_cbsibs": "000",
+              "cclasstrib": "000001",
+              "base_cbsibs": 44.9,
+              "aliquota_ibsuf": 0.1,
+              "vlr_ibsuf": 0.04,
+              "aliquota_ibsmun": 0,
+              "vlr_ibsmun": 0,
+              "aliquota_cbs": 0.9,
+              "vlr_cbs": 0.4
+            }
+          }
+        ],
+        "totais": {
+          "vlr_total_produto": 44.9,
+          "vlr_desconto": 0,
+          "vlr_liquido": 44.9,
+          "vlr_icms": 0,
+          "vlr_pis": 0,
+          "vlr_cofins": 0,
+          "vlr_ipi": 0,
+          "vlr_ii": 0
+        },
+        "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><nfeProc versao=\"4.00\" xmlns=\"http://www.portalfiscal.inf.br/nfe\"><NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe versao=\"4.00\" Id=\"NFe51261011995656000108650010000000041620005768\"><ide><cUF>51</cUF><cNF>62000576</cNF><natOp>VENDA AO CONSUMIDOR</natOp><mod>65</mod><serie>1</serie><nNF>4</nNF><dhEmi>2026-10-29T11:05:22-04:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest><cMunFG>5103403</cMunFG><tpImp>4</tpImp><tpEmis>1</tpEmis><cDV>8</cDV><tpAmb>2</tpAmb><finNFe>1</finNFe><indFinal>1</indFinal><indPres>1</indPres><indIntermed>0</indIntermed><procEmi>0</procEmi><verProc>1.0.0</verProc></ide><emit><CNPJ>11995656000108</CNPJ><xNome>R. OLIVEIRA MEIRELES LTDA</xNome><xFant>DISTRIBUIDORA MEIRELES</xFant><enderEmit><xLgr>Avenida Fernando Correa da Costa</xLgr><nro>5546</nro><xBairro>Centro</xBairro><cMun>5103403</cMun><xMun>Cuiaba</xMun><UF>MT</UF><CEP>78085700</CEP><cPais>1058</cPais><xPais>BRASIL</xPais></enderEmit><IE>133903095</IE><CRT>3</CRT></emit><det nItem=\"1\"><prod><cProd>58</cProd><cEAN>SEM GTIN</cEAN><xProd>NOTA FISCAL EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL</xProd><NCM>22041090</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>1.0000</qCom><vUnCom>44.9000000000</vUnCom><vProd>44.90</vProd><cEANTrib>SEM GTIN</cEANTrib><uTrib>UN</uTrib><qTrib>1.0000</qTrib><vUnTrib>44.9000000000</vUnTrib><indTot>1</indTot></prod><imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>44.90</vBC><pICMS>0.0000</pICMS><vICMS>0.00</vICMS></ICMS00></ICMS><PIS><PISOutr><CST>49</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>49</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>44.90</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.04</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.04</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>0.40</vCBS></gCBS></gIBSCBS></IBSCBS></imposto></det><total><ICMSTot><vBC>44.90</vBC><vICMS>0.00</vICMS><vICMSDeson>0.00</vICMSDeson><vFCP>0.00</vFCP><vBCST>0.00</vBCST><vST>0.00</vST><vFCPST>0.00</vFCPST><vFCPSTRet>0.00</vFCPSTRet><vProd>44.90</vProd><vFrete>0.00</vFrete><vSeg>0.00</vSeg><vDesc>0.00</vDesc><vII>0.00</vII><vIPI>0.00</vIPI><vIPIDevol>0.00</vIPIDevol><vPIS>0.00</vPIS><vCOFINS>0.00</vCOFINS><vOutro>0.00</vOutro><vNF>44.90</vNF></ICMSTot><IBSCBSTot><vBCIBSCBS>44.90</vBCIBSCBS><gIBS><gIBSUF><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSUF>0.04</vIBSUF></gIBSUF><gIBSMun><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.04</vIBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gIBS><gCBS><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vCBS>0.40</vCBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gCBS></IBSCBSTot></total><transp><modFrete>9</modFrete></transp><pag><detPag><indPag>0</indPag><tPag>04</tPag><vPag>44.90</vPag><card><tpIntegra>2</tpIntegra><CNPJ>04962772000165</CNPJ><tBand>02</tBand><cAut>290016</cAut><CNPJReceb>11995656000108</CNPJReceb></card></detPag></pag></infNFe><infNFeSupl><qrCode>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce?p=51261011995656000108650010000000041620005768|3|2</qrCode><urlChave>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce</urlChave></infNFeSupl><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"/><Reference URI=\"#NFe51261011995656000108650010000000041620005768\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"/><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"/><DigestValue>63QDq5hrrr3gqAMSGZtCAKls8Y8=</DigestValue></Reference></SignedInfo><SignatureValue>B7buRdv3OutwmoPcBwUDMFLfNi1slop0a/c+neVkcxdMPIANf4DiMKq8WDOGKP/71+Bz4Ngzjh/vTI/SlkmRxS9p0ziwVNSBwFSzbYSP1rPMLyJUlYYduPrnIXm1Jx+ERduVNGDd1vvDmmocWOyOMyr6N6OrcnDYZdqMnkmamHpGBesU5IGBP4fBJ+mZU9hKJL8V50XTd3cYZOJTAYdks/2d3wEGTCgY5T9rvweWE0wApn7iDg4mgkOJHz3WO99CftwD2aQ5DAMDKPZjTS8EZKFJY8Rf41ypLfsGSf5XhCFx08/yH2H+aevh0VFvxsR4yelerRmBxsCgcNqibOjhCg==</SignatureValue><KeyInfo><X509Data><X509Certificate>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</X509Certificate></X509Data></KeyInfo></Signature></NFe><protNFe versao=\"4.00\"><infProt Id=\"ID151260000380132\"><tpAmb>2</tpAmb><verAplic>4.00</verAplic><chNFe>51261011995656000108650010000000041620005768</chNFe><dhRecbto>2026-10-29T11:05:23-04:00</dhRecbto><nProt>151260000380132</nProt><digVal>63QDq5hrrr3gqAMSGZtCAKls8Y8=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>",
+        "xml_path": "cupom-fiscal/5/1/23/20261029110523.xml",
+        "chave_acesso": "51261011995656000108650010000000041620005768",
+        "protocolo": "151260000380132",
+        "status_sefaz": "autorizado"
+      },
+      "aviso_fiscal": null
+    }
+  },
+  "8d9af093-6fc9-4b7a-ab7e-709ffe54025f": {
+    "estado": "ok",
+    "inicio": "2026-10-29T15:09:20.602767+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 24,
+        "codigo_senha": "024",
+        "status": "pago",
+        "total": 52.9
+      },
+      "tickets": []
+    }
+  },
+  "4388dc34-00ce-4b83-9b25-35bb457eaddc": {
+    "estado": "ok",
+    "inicio": "2026-11-05T18:05:23.944834+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 29,
+        "codigo_senha": "029",
+        "status": "pago",
+        "total": 41.77
+      },
+      "tickets": [],
+      "cupom_fiscal": {
+        "empresa": {
+          "id": 1,
+          "razao_social": "R. OLIVEIRA MEIRELES LTDA",
+          "fantasia": "DISTRIBUIDORA MEIRELES",
+          "cnpj": "11995656000108",
+          "ie": "13.390.309-5",
+          "crt": "3"
+        },
+        "itens": [
+          {
+            "id_seq": 1,
+            "id_produto": 59,
+            "descproduto": "REFRIGERANTE COCA-COLA LATA 350ML",
+            "unidade": "UN",
+            "codigo_ncm": "22021000",
+            "cfop": "5102",
+            "quantidade": 3,
+            "vlr_unitario": 3.99,
+            "vlr_desconto": 0,
+            "vlr_total": 11.97,
+            "tributos": {
+              "csosn": null,
+              "cst_icms": "00",
+              "aliquota_icms": 0,
+              "reducao_bc": 0,
+              "base_icms": 11.97,
+              "vlr_icms": 0,
+              "cst_pis": "49",
+              "aliquota_pis": 0,
+              "base_pis": 0,
+              "vlr_pis": 0,
+              "cst_cofins": "49",
+              "aliquota_cofins": 0,
+              "base_cofins": 0,
+              "vlr_cofins": 0,
+              "cst_ipi": "99",
+              "aliquota_ipi": 0,
+              "base_ipi": 0,
+              "vlr_ipi": 0,
+              "base_ii": 0,
+              "vlr_ii": 0,
+              "cst_cbsibs": "000",
+              "cclasstrib": "000001",
+              "base_cbsibs": 11.97,
+              "aliquota_ibsuf": 0.1,
+              "vlr_ibsuf": 0.01,
+              "aliquota_ibsmun": 0,
+              "vlr_ibsmun": 0,
+              "aliquota_cbs": 0.9,
+              "vlr_cbs": 0.11
+            }
+          },
+          {
+            "id_seq": 2,
+            "id_produto": 50,
+            "descproduto": "CACHACA 51 965ML",
+            "unidade": "UN",
+            "codigo_ncm": "22084000",
+            "cfop": "5102",
+            "quantidade": 2,
+            "vlr_unitario": 14.9,
+            "vlr_desconto": 0,
+            "vlr_total": 29.8,
+            "tributos": {
+              "csosn": null,
+              "cst_icms": "00",
+              "aliquota_icms": 0,
+              "reducao_bc": 0,
+              "base_icms": 29.8,
+              "vlr_icms": 0,
+              "cst_pis": "49",
+              "aliquota_pis": 0,
+              "base_pis": 0,
+              "vlr_pis": 0,
+              "cst_cofins": "49",
+              "aliquota_cofins": 0,
+              "base_cofins": 0,
+              "vlr_cofins": 0,
+              "cst_ipi": "99",
+              "aliquota_ipi": 0,
+              "base_ipi": 0,
+              "vlr_ipi": 0,
+              "base_ii": 0,
+              "vlr_ii": 0,
+              "cst_cbsibs": "000",
+              "cclasstrib": "000001",
+              "base_cbsibs": 29.8,
+              "aliquota_ibsuf": 0.1,
+              "vlr_ibsuf": 0.03,
+              "aliquota_ibsmun": 0,
+              "vlr_ibsmun": 0,
+              "aliquota_cbs": 0.9,
+              "vlr_cbs": 0.27
+            }
+          }
+        ],
+        "totais": {
+          "vlr_total_produto": 41.77,
+          "vlr_desconto": 0,
+          "vlr_liquido": 41.77,
+          "vlr_icms": 0,
+          "vlr_pis": 0,
+          "vlr_cofins": 0,
+          "vlr_ipi": 0,
+          "vlr_ii": 0
+        },
+        "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><nfeProc versao=\"4.00\" xmlns=\"http://www.portalfiscal.inf.br/nfe\"><NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe versao=\"4.00\" Id=\"NFe51261111995656000108650010000000071195104069\"><ide><cUF>51</cUF><cNF>19510406</cNF><natOp>VENDA AO CONSUMIDOR</natOp><mod>65</mod><serie>1</serie><nNF>7</nNF><dhEmi>2026-11-05T14:05:24-04:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest><cMunFG>5103403</cMunFG><tpImp>4</tpImp><tpEmis>1</tpEmis><cDV>9</cDV><tpAmb>2</tpAmb><finNFe>1</finNFe><indFinal>1</indFinal><indPres>1</indPres><indIntermed>0</indIntermed><procEmi>0</procEmi><verProc>1.0.0</verProc></ide><emit><CNPJ>11995656000108</CNPJ><xNome>R. OLIVEIRA MEIRELES LTDA</xNome><xFant>DISTRIBUIDORA MEIRELES</xFant><enderEmit><xLgr>Avenida Fernando Correa da Costa</xLgr><nro>5546</nro><xBairro>Centro</xBairro><cMun>5103403</cMun><xMun>Cuiaba</xMun><UF>MT</UF><CEP>78085700</CEP><cPais>1058</cPais><xPais>BRASIL</xPais></enderEmit><IE>133903095</IE><CRT>3</CRT></emit><det nItem=\"1\"><prod><cProd>59</cProd><cEAN>SEM GTIN</cEAN><xProd>NOTA FISCAL EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL</xProd><NCM>22021000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>3.0000</qCom><vUnCom>3.9900000000</vUnCom><vProd>11.97</vProd><cEANTrib>SEM GTIN</cEANTrib><uTrib>UN</uTrib><qTrib>3.0000</qTrib><vUnTrib>3.9900000000</vUnTrib><indTot>1</indTot></prod><imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>11.97</vBC><pICMS>0.0000</pICMS><vICMS>0.00</vICMS></ICMS00></ICMS><PIS><PISOutr><CST>49</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>49</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>11.97</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.01</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.01</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>0.11</vCBS></gCBS></gIBSCBS></IBSCBS></imposto></det><det nItem=\"2\"><prod><cProd>50</cProd><cEAN>SEM GTIN</cEAN><xProd>CACHACA 51 965ML</xProd><NCM>22084000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>2.0000</qCom><vUnCom>14.9000000000</vUnCom><vProd>29.80</vProd><cEANTrib>SEM GTIN</cEANTrib><uTrib>UN</uTrib><qTrib>2.0000</qTrib><vUnTrib>14.9000000000</vUnTrib><indTot>1</indTot></prod><imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>29.80</vBC><pICMS>0.0000</pICMS><vICMS>0.00</vICMS></ICMS00></ICMS><PIS><PISOutr><CST>49</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>49</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>29.80</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.03</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.03</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>0.27</vCBS></gCBS></gIBSCBS></IBSCBS></imposto></det><total><ICMSTot><vBC>41.77</vBC><vICMS>0.00</vICMS><vICMSDeson>0.00</vICMSDeson><vFCP>0.00</vFCP><vBCST>0.00</vBCST><vST>0.00</vST><vFCPST>0.00</vFCPST><vFCPSTRet>0.00</vFCPSTRet><vProd>41.77</vProd><vFrete>0.00</vFrete><vSeg>0.00</vSeg><vDesc>0.00</vDesc><vII>0.00</vII><vIPI>0.00</vIPI><vIPIDevol>0.00</vIPIDevol><vPIS>0.00</vPIS><vCOFINS>0.00</vCOFINS><vOutro>0.00</vOutro><vNF>41.77</vNF></ICMSTot><IBSCBSTot><vBCIBSCBS>41.77</vBCIBSCBS><gIBS><gIBSUF><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSUF>0.04</vIBSUF></gIBSUF><gIBSMun><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.04</vIBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gIBS><gCBS><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vCBS>0.38</vCBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gCBS></IBSCBSTot></total><transp><modFrete>9</modFrete></transp><pag><detPag><indPag>0</indPag><tPag>17</tPag><vPag>41.77</vPag><card><tpIntegra>2</tpIntegra><CNPJ>04962772000165</CNPJ><cAut>000010050010</cAut><CNPJReceb>11995656000108</CNPJReceb></card></detPag></pag></infNFe><infNFeSupl><qrCode>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce?p=51261111995656000108650010000000071195104069|3|2</qrCode><urlChave>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce</urlChave></infNFeSupl><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"/><Reference URI=\"#NFe51261111995656000108650010000000071195104069\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"/><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"/><DigestValue>zHxSBUcCF6jkHLnq57IsGCdto2Y=</DigestValue></Reference></SignedInfo><SignatureValue>M/tN8X4JcIuKhT4QxCsvpOxTwkiisaP8303v7u1/kx97da/qpPLWsus+6n2mZweCFnkpf/X68uN6mR+EFoSbll+W3ujo833CIKyZHhfOC0fisekwhUgXkpqtwmCp7Kg732o7pwArVFaa2lDeZSadLqTHPxuirJyTJgggz8Jq4PG3GIJYoKUddqWMTAlrh9R8WbT+1DseP8hDgd9huTpiu12erUp8ZvueSS2K6RpAIFf4utJG66X0axBmkdJ8cxryXIRDehi5NNnfpY6o9JuBUPVNESIPywKr+uriVCnro1d4zK/NGW24AWvJg/aDsk735jxTIz4pzBvl8nJZPafvPg==</SignatureValue><KeyInfo><X509Data><X509Certificate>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</X509Certificate></X509Data></KeyInfo></Signature></NFe><protNFe versao=\"4.00\"><infProt Id=\"ID151260000381698\"><tpAmb>2</tpAmb><verAplic>4.00</verAplic><chNFe>51261111995656000108650010000000071195104069</chNFe><dhRecbto>2026-11-05T14:05:25-04:00</dhRecbto><nProt>151260000381698</nProt><digVal>zHxSBUcCF6jkHLnq57IsGCdto2Y=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>",
+        "xml_path": "cupom-fiscal/5/1/29/20261105140525.xml",
+        "chave_acesso": "51261111995656000108650010000000071195104069",
+        "protocolo": "151260000381698",
+        "status_sefaz": "autorizado"
+      },
+      "aviso_fiscal": null
+    }
   }
 }

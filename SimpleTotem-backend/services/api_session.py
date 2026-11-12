@@ -6,7 +6,7 @@ from fastapi import Request
 from sqlalchemy.orm import Session
 
 from core.credential_crypto import encrypt_secret
-from models.orm import ApiSessao
+from models.orm import ApiSessao, Empresa
 
 logger = logging.getLogger(__name__)
 
@@ -93,6 +93,29 @@ def update_tokens(db: Session, *, jwt_token: str, terminal_token: str) -> None:
 
 def get_session(db: Session) -> Optional[ApiSessao]:
     return db.query(ApiSessao).filter(ApiSessao.chave == SESSAO_CHAVE).first()
+
+
+def empresa_atual(db: Session) -> Optional[Empresa]:
+    """Empresa da sessão ativa. O banco pode guardar empresas de logins anteriores,
+    então nunca use Empresa.first() — pegaria a primeira da tabela, não a do totem."""
+    sessao = get_session(db)
+    if sessao and sessao.id_saas is not None and sessao.id_empresa is not None:
+        empresa = (
+            db.query(Empresa)
+            .filter(Empresa.id_saas == sessao.id_saas, Empresa.id_empresa == sessao.id_empresa)
+            .first()
+        )
+        if empresa:
+            return empresa
+    return db.query(Empresa).first()
+
+
+def clear_session(db: Session, app) -> None:
+    """Remove a sessão SimpleSfique (logout) — o totem volta ao setup inicial."""
+    db.query(ApiSessao).filter(ApiSessao.chave == SESSAO_CHAVE).delete()
+    db.commit()
+    for attr in ("external_api_token", "id_saas", "id_empresa", "simplesfique_email", "os_usuario"):
+        setattr(app.state, attr, None)
 
 
 def apply_session_to_app(request: Request, sessao: ApiSessao) -> None:

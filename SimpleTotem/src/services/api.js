@@ -192,6 +192,16 @@ export async function salvarConfigHardware(config) {
 }
 
 /** Status consolidado de todos os periféricos. */
+/** Vídeos do modo de espera (via Ticketera): [{ id, nome, url }] com URL pública. */
+export async function obterVideosEspera() {
+  return apiFetch('/midia/videos')
+}
+
+/** URL tocável de um vídeo da lista: relativa → no backend; absoluta (nuvem) → como veio. */
+export function resolverUrlVideo(url) {
+  return /^https?:\/\//i.test(url) ? url : `${getApiBaseUrl()}${url}`
+}
+
 /** Leitura atual da balança: { status, peso_g, estavel, porta }. */
 export async function obterPesoBalanca() {
   return apiFetch('/balanca/peso')
@@ -591,6 +601,11 @@ export async function obterSessaoTotem() {
   const text = await res.text()
   if (!text) return null
   try { return JSON.parse(text) } catch { return null }
+}
+
+export async function deslogarSessaoTotem() {
+  const res = await fetch(`${getApiBaseUrl()}/sinc/sessao`, { method: 'DELETE' })
+  if (!res.ok) throw new Error(`Erro ${res.status}: ${await res.text()}`)
 }
 
 export async function salvarSessaoTotem(payload) {

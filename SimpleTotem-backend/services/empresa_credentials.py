@@ -7,6 +7,7 @@ from typing import Any, Dict, Optional
 from sqlalchemy.orm import Session
 
 from core.credential_crypto import decrypt_secret, encrypt_secret
+from services import api_session
 from models.orm import Empresa
 
 
@@ -30,7 +31,7 @@ def apply_credentials(
 
 
 def update_os_credentials(db: Session, usuario: str, senha: str) -> None:
-    empresa = db.query(Empresa).first()
+    empresa = api_session.empresa_atual(db)
     if not empresa:
         return
     empresa.usuario_os = usuario.strip()

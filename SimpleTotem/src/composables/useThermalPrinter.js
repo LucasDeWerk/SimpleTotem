@@ -118,6 +118,7 @@ export function useThermalPrinter() {
 
     lines.push(
       center('COMPROVANTE DE VENDA'),
+      ...(orderData.semValorFiscal ? [bold(center('SEM VALOR FISCAL'))] : []),
       sepForte,
       center(`Pedido #${orderData.orderNumber || '—'}`),
       center(orderData.date || ''),

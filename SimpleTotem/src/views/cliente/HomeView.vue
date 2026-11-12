@@ -26,6 +26,17 @@
       <LanguageSwitcher />
     </div>
 
+    <!-- Modo de espera: vídeos em tela cheia; qualquer toque fecha -->
+    <AttractOverlay
+      v-if="espera.ativo.value"
+      :src="espera.urlAtual.value"
+      :single="espera.videos.value.length === 1"
+      :message="lang.t.tapToStart"
+      @dismiss="espera.dispensar"
+      @ended="espera.proximo"
+      @error="espera.falhou"
+    />
+
     <!-- Acesso admin oculto: toque 5x no canto inferior direito -->
     <div class="admin-access-area" @click="adminTapCount++"></div>
   </div>
@@ -38,6 +49,8 @@ import { useSessionStore } from '@/stores/session'
 import { useLanguageStore } from '@/stores/language'
 import { useSimpleSfiqueStore } from '@/stores/simplesfique'
 import LanguageSwitcher from '@/components/shared/LanguageSwitcher.vue'
+import AttractOverlay from '@/components/shared/AttractOverlay.vue'
+import { useModoEspera } from '@/composables/useModoEspera'
 
 const router = useRouter()
 const session = useSessionStore()
@@ -45,6 +58,7 @@ const lang = useLanguageStore()
 const sfique = useSimpleSfiqueStore()
 
 const adminTapCount = ref(0)
+const espera = useModoEspera()
 
 function startOrder() {
   if (!sfique.isConfigured) {

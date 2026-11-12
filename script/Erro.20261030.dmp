@@ -1,0 +1,16 @@
+16:30:37: ##### Algum(ns) objeto(s) nao foi(ram) destruido(s) ##### 
+
+16:30:37: ============== 25 primeiros objetos da pilha: ==============
+
+16:30:37: Objeto String instanciado na linha 1913 do arquivo clisitefi_ascii
+
+16:30:37: ==============  Total de 1 objetos nao destuidos  ==============
+
+16:34:29: ##### Algum(ns) objeto(s) nao foi(ram) destruido(s) ##### 
+
+16:34:29: ============== 25 primeiros objetos da pilha: ==============
+
+16:34:29: Objeto String instanciado na linha 1913 do arquivo clisitefi_ascii
+
+16:34:29: ==============  Total de 1 objetos nao destuidos  ==============
+

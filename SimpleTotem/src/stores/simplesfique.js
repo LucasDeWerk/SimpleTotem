@@ -11,6 +11,7 @@ import {
   salvarSessaoTotem,
   salvarEmpresaSimpleSfique,
   reloginSfique,
+  deslogarSessaoTotem,
 } from '@/services/api'
 
 export const useSimpleSfiqueStore = defineStore('simplesfique', () => {
@@ -170,6 +171,12 @@ export const useSimpleSfiqueStore = defineStore('simplesfique', () => {
   // Registra o callback de refresh — ativo para toda a vida do app
   setSfiqueTokenRefresher(reloginAutomatico)
 
+  /** Logout completo: apaga a sessão salva no backend e limpa o estado local. */
+  async function deslogar() {
+    await deslogarSessaoTotem()
+    logout()
+  }
+
   function logout() {
     jwtToken.value = ''
     terminalToken.value = ''
@@ -198,6 +205,7 @@ export const useSimpleSfiqueStore = defineStore('simplesfique', () => {
     hydrateAttempted,
     isAuthenticated,
     isConfigured,
+    deslogar,
     login,
     listarTerminais,
     validarSenha,

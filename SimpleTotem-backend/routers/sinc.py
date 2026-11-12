@@ -79,7 +79,7 @@ def sinc_empresa(
 def get_empresa(
     db: Session = Depends(get_db),
 ):
-    empresa = db.query(Empresa).first()
+    empresa = api_session.empresa_atual(db)
     if not empresa:
         return None
     return empresa
@@ -106,6 +106,12 @@ async def simplesfique_login(
 @router.get("/sessao", response_model=Optional[SessaoCompletaOut])
 def obter_sessao(db: Session = Depends(get_db)):
     return api_session.sessao_to_dict_completa(api_session.get_session(db))
+
+
+@router.delete("/sessao", status_code=204)
+def deslogar_sessao(request: Request, db: Session = Depends(get_db)):
+    """Logout do SimpleSfique: apaga tokens e credenciais salvas."""
+    api_session.clear_session(db, request.app)
 
 
 @router.post("/simplesfique/sessao-totem", response_model=SessaoCompletaOut)

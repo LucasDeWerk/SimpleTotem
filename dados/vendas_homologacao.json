@@ -4486,5 +4486,1648 @@
       "pix": false,
       "resultado_codigo": 0
     }
+  },
+  {
+    "transacao_id": "1ea94e35-241d-487e-912d-9960ff671a8d",
+    "data_hora": "2026-10-28T10:09:09.358332",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028100742",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 1,
+          "descricao": "CERVEJA SKOL LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 3.69,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "280010",
+      "nsu_host": "999280010",
+      "autorizacao": "280010",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "520650",
+        "1190": "9876",
+        "1002": "2904",
+        "2021": "520650******9876",
+        "2022": "2904",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "883020794",
+        "2333": "5",
+        "951": "02",
+        "952": "280010",
+        "2": "32",
+        "3": "05006000000;022489F2608B462923DBD033FA09F2701809F10120314A5410002000000030055FF50077900FF9F3704C74923A19F36020123950500200080019A032610289C01009F02060000000003695F2A02098682021B809F1A0200769F03060000000000009F34033F00025F3401009F6E07007600003231008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "280010",
+        "134": "999280010",
+        "135": "280010",
+        "105": "20261028100912",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102828001005;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280010\\MU                      28/10/26 10:09\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280010\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280010\\MU                      28/10/26 10:09\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280010\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 3.69,
+      "pix": false,
+      "resultado_codigo": 0
+    }
+  },
+  {
+    "transacao_id": "f4189411-c7de-415a-bdc8-3264cc5d7c68",
+    "data_hora": "2026-10-28T10:19:37.719780",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028101913",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 4,
+          "descricao": "CERVEJA BRAHMA CHOPP LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 3.69,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "280011",
+      "nsu_host": "999280011",
+      "autorizacao": "280011",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "520650",
+        "1190": "9876",
+        "1002": "2904",
+        "2021": "520650******9876",
+        "2022": "2904",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "892137154",
+        "2333": "5",
+        "951": "02",
+        "952": "280011",
+        "2": "32",
+        "3": "05006000000;022489F26084D6AE66CEE50342F9F2701809F10120314A5410002000000030043AC9822BB00FF9F3704AE5640EC9F36020124950500200080019A032610289C01009F02060000000003695F2A02098682021B809F1A0200769F03060000000000009F34033F00025F3401009F6E07007600003231008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "280011",
+        "134": "999280011",
+        "135": "280011",
+        "105": "20261028101940",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102828001105;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280011\\MU                      28/10/26 10:19\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280011\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280011\\MU                      28/10/26 10:19\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280011\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 3.69,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "005",
+    "cupom_fiscal": {
+      "erro_cupom_fiscal": true,
+      "mensagem_erro": "Inscrição Estadual (IE) da empresa não cadastrada. Preencha o campo IE na configuração da empresa ou informe \"ISENTO\" se a empresa for isenta."
+    }
+  },
+  {
+    "transacao_id": "311b2198-39e7-43dc-b4ff-3765262d82b2",
+    "data_hora": "2026-10-28T10:35:10.295689",
+    "status": "negada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028103448",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 57,
+          "descricao": "ESPUMANTE SALTON BRUT 750ML",
+          "quantidade": 19.0,
+          "preco_unitario": 52.9
+        }
+      ],
+      "total": 1005.1,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "",
+      "nsu_host": "",
+      "autorizacao": "",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113"
+      },
+      "modalidade": "",
+      "bandeira": "",
+      "linhas_cupom": [
+        "VALOR: R$ 1005,10"
+      ],
+      "cupom_bruto": "VALOR: R$ 1005,10",
+      "total_cobrado": 1005.1,
+      "pix": false,
+      "resultado_codigo": -2
+    }
+  },
+  {
+    "transacao_id": "4cd1ddff-57ff-44f2-bcde-6a1d7e18fd9f",
+    "data_hora": "2026-10-28T10:36:36.301098",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028103536",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 57,
+          "descricao": "ESPUMANTE SALTON BRUT 750ML",
+          "quantidade": 14.0,
+          "preco_unitario": 52.9
+        }
+      ],
+      "total": 740.6,
+      "metodo_pagamento_id": "17",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "280012",
+      "nsu_host": "00000000000010280012",
+      "autorizacao": "",
+      "documento_pix": "000010280012",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "0": "122824029",
+        "106": "60110024",
+        "107": "Pix",
+        "131": "00271",
+        "4249": "12345678908765432345687888888888",
+        "2623": "000000000000000",
+        "2620": "111111111122222222223333333333444444444455555555556666666666",
+        "545": "02",
+        "546": "02",
+        "108": "00000",
+        "109": "50",
+        "505": "00",
+        "951": "99",
+        "950": "11223344556677",
+        "953": "999",
+        "949": "2",
+        "952": "000010280012",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "2": "220",
+        "161": "0",
+        "100": "9999",
+        "101": "Carteira Digital",
+        "102": "Carteira Digital",
+        "123": "00",
+        "134": "00000000000010280012",
+        "4077": "000010280012",
+        "2010": "00",
+        "133": "280012",
+        "105": "20261028103548",
+        "158": "ER",
+        "156": "Pix             ",
+        "157": "000000000000000",
+        "1": "1028280012ER;1;192.168.10.11"
+      },
+      "modalidade": "Carteira Digital",
+      "bandeira": "Pix             ",
+      "linhas_cupom": [
+        "X SIMULACAO\\X 000000000000000\\E 2a VIA - ESTABELECIMENTO\\X\\X DOCUMENTO = 000010280012\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": "X SIMULACAO\\X 000000000000000\\E 2a VIA - ESTABELECIMENTO\\X\\X DOCUMENTO = 000010280012\\          SiTef from Fiserv\\",
+      "total_cobrado": 740.6,
+      "pix": true,
+      "resultado_codigo": 0
+    }
+  },
+  {
+    "transacao_id": "ea8ebb1c-1729-4c06-a60b-6009a75d8c99",
+    "data_hora": "2026-10-28T15:44:43.693403",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028154430",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 4,
+          "descricao": "CERVEJA BRAHMA CHOPP LATA 350ML",
+          "quantidade": 2.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 7.38,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "280013",
+      "nsu_host": "999280013",
+      "autorizacao": "280013",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "512267",
+        "1190": "8121",
+        "1002": "2810",
+        "2021": "512267******8121",
+        "2022": "2810",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "1245163770",
+        "2333": "5",
+        "951": "02",
+        "952": "280013",
+        "2": "32",
+        "3": "05006000000;022489F2608B140DF50F6AF20129F2701809F10120010A04003220000000000000000000000FF9F3704EA4378EB9F36020481950500000080019A032610289C01009F02060000000007385F2A020986820219809F1A0200769F03060000000000009F34031F03025F3401019F6E07007600003030008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "280013",
+        "134": "999280013",
+        "135": "280013",
+        "105": "20261028154448",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102828001305;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 7,38\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280013\\MU                      28/10/26 15:44\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280013\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 7,38\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280013\\MU                      28/10/26 15:44\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280013\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 7.38,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "013",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "6820a1cf-5169-4aec-9cd8-2ed4bbd557a8",
+    "data_hora": "2026-10-28T15:54:40.122416",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028155425",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 1,
+          "descricao": "CERVEJA SKOL LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        },
+        {
+          "produto_id": 10,
+          "descricao": "CERVEJA AMSTEL LATA 350ML",
+          "quantidade": 2.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 11.07,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "280014",
+      "nsu_host": "999280014",
+      "autorizacao": "280014",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "512267",
+        "1190": "8121",
+        "1002": "2810",
+        "2021": "512267******8121",
+        "2022": "2810",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "1640507469",
+        "2333": "5",
+        "951": "02",
+        "952": "280014",
+        "2": "32",
+        "3": "05006000000;022489F2608DFCFEAB14841869B9F2701809F10120010A04003220000000000000000000000FF9F37045A63D7929F36020482950500000080019A032610289C01009F02060000000011075F2A020986820219809F1A0200769F03060000000000009F34031F03025F3401019F6E07007600003030008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "280014",
+        "134": "999280014",
+        "135": "280014",
+        "105": "20261028155444",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102828001405;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 11,07\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280014\\MU                      28/10/26 15:54\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280014\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 11,07\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280014\\MU                      28/10/26 15:54\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280014\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 11.07,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "014",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "3aeca026-dd7d-446a-b584-fc5c8f16ee51",
+    "data_hora": "2026-10-28T15:57:14.589137",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028155700",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 4,
+          "descricao": "CERVEJA BRAHMA CHOPP LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 3.69,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "280015",
+      "nsu_host": "999280015",
+      "autorizacao": "280015",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "512267",
+        "1190": "8121",
+        "1002": "2810",
+        "2021": "512267******8121",
+        "2022": "2810",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "1290972562",
+        "2333": "5",
+        "951": "02",
+        "952": "280015",
+        "2": "32",
+        "3": "05006000000;022489F26089CD79309F49BBDA49F2701809F10120010A04003220000000000000000000000FF9F37043ACDF4C09F36020483950500000080019A032610289C01009F02060000000003695F2A020986820219809F1A0200769F03060000000000009F34031F03025F3401019F6E07007600003030008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "280015",
+        "134": "999280015",
+        "135": "280015",
+        "105": "20261028155719",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102828001505;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280015\\MU                      28/10/26 15:57\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280015\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280015\\MU                      28/10/26 15:57\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280015\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 3.69,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "015",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "093a41aa-32f1-4142-a793-36bcc78b9f04",
+    "data_hora": "2026-10-28T16:00:37.346480",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261028160023",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 4,
+          "descricao": "CERVEJA BRAHMA CHOPP LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 3.69,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "280016",
+      "nsu_host": "999280016",
+      "autorizacao": "280016",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "512267",
+        "1190": "8121",
+        "1002": "2810",
+        "2021": "512267******8121",
+        "2022": "2810",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "1535729831",
+        "2333": "5",
+        "951": "02",
+        "952": "280016",
+        "2": "32",
+        "3": "05006000000;022489F260842E99AC55D98D9F69F2701809F10120010A04003220000000000000000000000FF9F3704B21A3D5E9F36020484950500000080019A032610289C01009F02060000000003695F2A020986820219809F1A0200769F03060000000000009F34031F03025F3401019F6E07007600003030008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "280016",
+        "134": "999280016",
+        "135": "280016",
+        "105": "20261028160041",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102828001605;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280016\\MU                      28/10/26 16:00\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280016\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                         Valor: 3,69\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 280016\\MU                      28/10/26 16:00\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999280016\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 3.69,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "016",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "725d547c-1e63-4400-a698-4c98666d60bd",
+    "data_hora": "2026-10-29T09:07:28.261360",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029090626",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 59,
+          "descricao": "REFRIGERANTE COCA-COLA LATA 350ML",
+          "quantidade": 3.0,
+          "preco_unitario": 3.99
+        },
+        {
+          "produto_id": 68,
+          "descricao": "REFRIGERANTE SPRITE PET 2L",
+          "quantidade": 3.0,
+          "preco_unitario": 9.49
+        }
+      ],
+      "total": 40.44,
+      "metodo_pagamento_id": "17",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290009",
+      "nsu_host": "00000000000010290009",
+      "autorizacao": "",
+      "documento_pix": "000010290009",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "0": "195351360",
+        "106": "60110024",
+        "107": "Pix",
+        "131": "00271",
+        "4249": "12345678908765432345687888888888",
+        "2623": "000000000000000",
+        "2620": "111111111122222222223333333333444444444455555555556666666666",
+        "545": "02",
+        "546": "02",
+        "108": "00000",
+        "109": "50",
+        "505": "00",
+        "951": "99",
+        "950": "11223344556677",
+        "953": "999",
+        "949": "2",
+        "952": "000010290009",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "2": "220",
+        "161": "0",
+        "100": "9999",
+        "101": "Carteira Digital",
+        "102": "Carteira Digital",
+        "123": "00",
+        "134": "00000000000010290009",
+        "4077": "000010290009",
+        "2010": "00",
+        "133": "290009",
+        "105": "20261029090640",
+        "158": "ER",
+        "156": "Pix             ",
+        "157": "000000000000000",
+        "1": "1029290009ER;1;192.168.10.11"
+      },
+      "modalidade": "Carteira Digital",
+      "bandeira": "Pix             ",
+      "linhas_cupom": [
+        "X SIMULACAO\\X 000000000000000\\E 2a VIA - ESTABELECIMENTO\\X\\X DOCUMENTO = 000010290009\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": "X SIMULACAO\\X 000000000000000\\E 2a VIA - ESTABELECIMENTO\\X\\X DOCUMENTO = 000010290009\\          SiTef from Fiserv\\",
+      "total_cobrado": 40.44,
+      "pix": true,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "017",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "6d73da77-965a-4338-b76c-a5a5213eae52",
+    "data_hora": "2026-10-29T10:20:27.853565",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029102006",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 57,
+          "descricao": "ESPUMANTE SALTON BRUT 750ML",
+          "quantidade": 1.0,
+          "preco_unitario": 52.9
+        },
+        {
+          "produto_id": 84,
+          "descricao": "ENERGETICO MONSTER ENERGY LATA 473ML",
+          "quantidade": 1.0,
+          "preco_unitario": 9.99
+        }
+      ],
+      "total": 62.89,
+      "metodo_pagamento_id": "3",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290011",
+      "nsu_host": "999290011",
+      "autorizacao": "290011",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "521434",
+        "1190": "9373",
+        "1002": "2711",
+        "2021": "521434******9373",
+        "2022": "2711",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "0",
+        "2364": "1",
+        "2421": "0",
+        "132": "00002",
+        "170": "1",
+        "171": "2",
+        "172": "99",
+        "174": "1",
+        "175": "2",
+        "176": "99",
+        "724": "0",
+        "725": "0",
+        "726": "0",
+        "727": "0",
+        "2974": "0",
+        "5074": "0",
+        "0": "446647484",
+        "2333": "1",
+        "951": "02",
+        "952": "290011",
+        "2": "56",
+        "3": "05006000000;022489F2608684DB25583107D5B9F2701809F10120114A14000420000000400000000000000009F3704965A49A59F36020104950500000080019A032610299C01009F02060000000062895F2A02098682021B809F1A0200769F03060000000000009F34030100025F3401009F6E07007600003231008407A0000000041010;",
+        "161": "0",
+        "100": "0202",
+        "101": "Cartao de Credito Parcelado Estabelecimento",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "290011",
+        "134": "999290011",
+        "135": "290011",
+        "105": "20261029102030",
+        "158": "05",
+        "156": "MASTERCARD      ",
+        "157": "000000000000005",
+        "1": "102929001105;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Credito Parcelado Estabelecimento",
+      "bandeira": "MASTERCARD      ",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 3000\\DO                        Valor: 62,89\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290011\\MU                      29/10/26 10:20\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290011\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 3000\\DO                        Valor: 62,89\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290011\\MU                      29/10/26 10:20\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290011\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 62.89,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "018",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "2803f93f-a823-4f17-9230-8a96d88b356a",
+    "data_hora": "2026-10-29T10:21:36.924058",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029102122",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 87,
+          "descricao": "ISOTONICO POWERADE UVA 500ML",
+          "quantidade": 3.0,
+          "preco_unitario": 5.99
+        }
+      ],
+      "total": 17.97,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290012",
+      "nsu_host": "999290012",
+      "autorizacao": "290012",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "521434",
+        "1190": "9373",
+        "1002": "2711",
+        "2021": "521434******9373",
+        "2022": "2711",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "334742439",
+        "2333": "5",
+        "951": "02",
+        "952": "290012",
+        "2": "32",
+        "3": "05006000000;022489F26082C64E4E84F9937B99F2701809F10120114A14000420000000400000000000000009F3704B3C1B0D99F36020105950500000080019A032610299C01009F02060000000017975F2A02098682021B809F1A0200769F03060000000000009F34033F00025F3401009F6E07007600003231008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "290012",
+        "134": "999290012",
+        "135": "290012",
+        "105": "20261029102139",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102929001205;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 17,97\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290012\\MU                      29/10/26 10:21\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290012\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 17,97\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290012\\MU                      29/10/26 10:21\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290012\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 17.97,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "019",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "45d44109-ae8c-4b1d-bae0-81123422296c",
+    "data_hora": "2026-10-29T10:24:05.737892",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029102346",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 52,
+          "descricao": "CACHACA VELHO BARREIRO 910ML",
+          "quantidade": 2.0,
+          "preco_unitario": 15.9
+        }
+      ],
+      "total": 31.8,
+      "metodo_pagamento_id": "3",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290013",
+      "nsu_host": "999290013",
+      "autorizacao": "290013",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "521434",
+        "1190": "9373",
+        "1002": "2711",
+        "2021": "521434******9373",
+        "2022": "2711",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "0",
+        "2364": "1",
+        "2421": "0",
+        "132": "00002",
+        "170": "1",
+        "171": "2",
+        "172": "99",
+        "174": "1",
+        "175": "2",
+        "176": "99",
+        "724": "0",
+        "725": "0",
+        "726": "0",
+        "727": "0",
+        "2974": "0",
+        "5074": "0",
+        "0": "842272233",
+        "2333": "1",
+        "951": "02",
+        "952": "290013",
+        "2": "56",
+        "3": "05006000000;022489F2608339DE4C5DCC6026D9F2701809F10120114A14000420000000400000000000000009F3704FE2E98F99F36020106950500000080019A032610299C01009F02060000000031805F2A02098682021B809F1A0200769F03060000000000009F34033F00025F3401009F6E07007600003231008407A0000000041010;",
+        "161": "0",
+        "100": "0200",
+        "101": "Cartao de Credito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "290013",
+        "134": "999290013",
+        "135": "290013",
+        "105": "20261029102408",
+        "158": "05",
+        "156": "MASTERCARD      ",
+        "157": "000000000000005",
+        "1": "102929001305;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Credito a Vista",
+      "bandeira": "MASTERCARD      ",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 3000\\DO                        Valor: 31,80\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290013\\MU                      29/10/26 10:24\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290013\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 3000\\DO                        Valor: 31,80\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290013\\MU                      29/10/26 10:24\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290013\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 31.8,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "020",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "8952895a-e394-4bac-b2e6-b660e1e3b7dd",
+    "data_hora": "2026-10-29T10:25:05.797065",
+    "status": "negada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029102450",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 4,
+          "descricao": "CERVEJA BRAHMA CHOPP LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 3.69,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "",
+      "nsu_host": "",
+      "autorizacao": "",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113"
+      },
+      "modalidade": "",
+      "bandeira": "",
+      "linhas_cupom": [
+        "VALOR: R$ 3,69"
+      ],
+      "cupom_bruto": "VALOR: R$ 3,69",
+      "total_cobrado": 3.69,
+      "pix": false,
+      "resultado_codigo": -2
+    }
+  },
+  {
+    "transacao_id": "8f670f0d-b48b-4a1d-9b08-7d3e8f3570c6",
+    "data_hora": "2026-10-29T10:25:36.012491",
+    "status": "negada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029102521",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 4,
+          "descricao": "CERVEJA BRAHMA CHOPP LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        },
+        {
+          "produto_id": 87,
+          "descricao": "ISOTONICO POWERADE UVA 500ML",
+          "quantidade": 2.0,
+          "preco_unitario": 5.99
+        }
+      ],
+      "total": 15.67,
+      "metodo_pagamento_id": "3",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "",
+      "nsu_host": "",
+      "autorizacao": "",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113"
+      },
+      "modalidade": "",
+      "bandeira": "",
+      "linhas_cupom": [
+        "VALOR: R$ 15,67"
+      ],
+      "cupom_bruto": "VALOR: R$ 15,67",
+      "total_cobrado": 15.67,
+      "pix": false,
+      "resultado_codigo": -2
+    }
+  },
+  {
+    "transacao_id": "cfed2d11-f12b-4c4e-aa10-09744fd9b7e7",
+    "data_hora": "2026-10-29T10:33:46.249281",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029103159",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 4,
+          "descricao": "CERVEJA BRAHMA CHOPP LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        },
+        {
+          "produto_id": 87,
+          "descricao": "ISOTONICO POWERADE UVA 500ML",
+          "quantidade": 2.0,
+          "preco_unitario": 5.99
+        },
+        {
+          "produto_id": 46,
+          "descricao": "GIN TANQUERAY 750ML",
+          "quantidade": 10.0,
+          "preco_unitario": 119.9
+        }
+      ],
+      "total": 1214.67,
+      "metodo_pagamento_id": "3",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290014",
+      "nsu_host": "999290014",
+      "autorizacao": "290014",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "234087",
+        "1190": "2689",
+        "1002": "3409",
+        "1003": "SOUZA/GUILHERME ALVES",
+        "2021": "234087******2689",
+        "2022": "3409",
+        "2023": "SOUZA/GUILHERME ALVES",
+        "2090": "3",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "0",
+        "2364": "1",
+        "2421": "0",
+        "132": "00002",
+        "170": "1",
+        "171": "2",
+        "172": "99",
+        "174": "1",
+        "175": "2",
+        "176": "99",
+        "724": "0",
+        "725": "0",
+        "726": "0",
+        "727": "0",
+        "2974": "0",
+        "5074": "0",
+        "0": "2104941037",
+        "2333": "1",
+        "951": "02",
+        "952": "290014",
+        "2": "56",
+        "3": "05006000100;022289F26087404D9B90A3B53FF9F2701409F10120210650003020000000000000000000000FF9F37048C853BFC9F36020013950504000080009A032610299C01009F02060000001214675F2A020986820239009F1A0200769F03060000000000009F34034103025F3401008407A0000000041010;",
+        "161": "0",
+        "100": "0202",
+        "101": "Cartao de Credito Parcelado Estabelecimento",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "290014",
+        "134": "999290014",
+        "135": "290014",
+        "105": "20261029103343",
+        "158": "05",
+        "156": "MASTERCARD      ",
+        "157": "000000000000005",
+        "1": "102929001405;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Credito Parcelado Estabelecimento",
+      "bandeira": "MASTERCARD      ",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 3000\\DO                     Valor: 1.214,67\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290014\\MU                      29/10/26 10:33\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290014\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 3000\\DO                     Valor: 1.214,67\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290014\\MU                      29/10/26 10:33\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290014\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 1214.67,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "021",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "fb6cca68-03cc-4e3a-9b50-03133b1dde92",
+    "data_hora": "2026-10-29T11:01:40.320596",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029110123",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 40,
+          "descricao": "VODKA SMIRNOFF 998ML",
+          "quantidade": 1.0,
+          "preco_unitario": 39.9
+        }
+      ],
+      "total": 39.9,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290015",
+      "nsu_host": "999290015",
+      "autorizacao": "290015",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "520650",
+        "1190": "9876",
+        "1002": "2904",
+        "2021": "520650******9876",
+        "2022": "2904",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "1342801800",
+        "2333": "5",
+        "951": "02",
+        "952": "290015",
+        "2": "32",
+        "3": "05006000000;022489F2608E9B0BC289446998B9F2701809F10120314A541000200000003006C8545D66300FF9F37045F3E08AE9F36020126950500200080019A032610299C01009F02060000000039905F2A02098682021B809F1A0200769F03060000000000009F34033F00025F3401009F6E07007600003231008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "290015",
+        "134": "999290015",
+        "135": "290015",
+        "105": "20261029110143",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102929001505;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 39,90\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290015\\MU                      29/10/26 11:01\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290015\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 39,90\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290015\\MU                      29/10/26 11:01\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290015\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 39.9,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "022",
+    "cupom_fiscal": {
+      "erro_cupom_fiscal": true,
+      "codigo": "NFCE_NAO_CONFIGURADA",
+      "mensagem_erro": "Venda registrada, mas sem cupom fiscal. O cupom fiscal não pode ser emitido: A empresa está sem Inscrição Estadual (IE).",
+      "pendencias": [
+        {
+          "codigo": "SEM_IE",
+          "mensagem": "A empresa está sem Inscrição Estadual (IE).",
+          "como_resolver": "Abra Empresas e preencha a IE, ou escreva ISENTO se a empresa for isenta."
+        }
+      ]
+    }
+  },
+  {
+    "transacao_id": "5f36a819-2606-40a0-9894-563e7f2178fa",
+    "data_hora": "2026-10-29T11:05:22.325515",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "64949971000165",
+    "cupom": "20261029110504",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 58,
+          "descricao": "ESPUMANTE AURORA MOSCATEL 750ML",
+          "quantidade": 1.0,
+          "preco_unitario": 44.9
+        }
+      ],
+      "total": 44.9,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290016",
+      "nsu_host": "999290016",
+      "autorizacao": "290016",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "520650",
+        "1190": "9876",
+        "1002": "2904",
+        "2021": "520650******9876",
+        "2022": "2904",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "2093429132",
+        "2333": "5",
+        "951": "02",
+        "952": "290016",
+        "2": "32",
+        "3": "05006000000;022489F26080CE684A96F2CDFED9F2701809F10120314A541000200000003008F12D933AD00FF9F37041F0C448B9F36020127950500200080019A032610299C01009F02060000000044905F2A02098682021B809F1A0200769F03060000000000009F34033F00025F3401009F6E07007600003231008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "290016",
+        "134": "999290016",
+        "135": "290016",
+        "105": "20261029110525",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102929001605;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 44,90\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290016\\MU                      29/10/26 11:05\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290016\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 44,90\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290016\\MU                      29/10/26 11:05\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290016\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 44.9,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "023",
+    "cupom_fiscal": {
+      "empresa": {
+        "id": 1,
+        "razao_social": "R. OLIVEIRA MEIRELES LTDA",
+        "fantasia": "DISTRIBUIDORA MEIRELES",
+        "cnpj": "11995656000108",
+        "ie": "13.390.309-5",
+        "crt": "3"
+      },
+      "itens": [
+        {
+          "id_seq": 1,
+          "id_produto": 58,
+          "descproduto": "ESPUMANTE AURORA MOSCATEL 750ML",
+          "unidade": "UN",
+          "codigo_ncm": "22041090",
+          "cfop": "5102",
+          "quantidade": 1,
+          "vlr_unitario": 44.9,
+          "vlr_desconto": 0,
+          "vlr_total": 44.9,
+          "tributos": {
+            "csosn": null,
+            "cst_icms": "00",
+            "aliquota_icms": 0,
+            "reducao_bc": 0,
+            "base_icms": 44.9,
+            "vlr_icms": 0,
+            "cst_pis": "49",
+            "aliquota_pis": 0,
+            "base_pis": 0,
+            "vlr_pis": 0,
+            "cst_cofins": "49",
+            "aliquota_cofins": 0,
+            "base_cofins": 0,
+            "vlr_cofins": 0,
+            "cst_ipi": "99",
+            "aliquota_ipi": 0,
+            "base_ipi": 0,
+            "vlr_ipi": 0,
+            "base_ii": 0,
+            "vlr_ii": 0,
+            "cst_cbsibs": "000",
+            "cclasstrib": "000001",
+            "base_cbsibs": 44.9,
+            "aliquota_ibsuf": 0.1,
+            "vlr_ibsuf": 0.04,
+            "aliquota_ibsmun": 0,
+            "vlr_ibsmun": 0,
+            "aliquota_cbs": 0.9,
+            "vlr_cbs": 0.4
+          }
+        }
+      ],
+      "totais": {
+        "vlr_total_produto": 44.9,
+        "vlr_desconto": 0,
+        "vlr_liquido": 44.9,
+        "vlr_icms": 0,
+        "vlr_pis": 0,
+        "vlr_cofins": 0,
+        "vlr_ipi": 0,
+        "vlr_ii": 0
+      },
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><nfeProc versao=\"4.00\" xmlns=\"http://www.portalfiscal.inf.br/nfe\"><NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe versao=\"4.00\" Id=\"NFe51261011995656000108650010000000041620005768\"><ide><cUF>51</cUF><cNF>62000576</cNF><natOp>VENDA AO CONSUMIDOR</natOp><mod>65</mod><serie>1</serie><nNF>4</nNF><dhEmi>2026-10-29T11:05:22-04:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest><cMunFG>5103403</cMunFG><tpImp>4</tpImp><tpEmis>1</tpEmis><cDV>8</cDV><tpAmb>2</tpAmb><finNFe>1</finNFe><indFinal>1</indFinal><indPres>1</indPres><indIntermed>0</indIntermed><procEmi>0</procEmi><verProc>1.0.0</verProc></ide><emit><CNPJ>11995656000108</CNPJ><xNome>R. OLIVEIRA MEIRELES LTDA</xNome><xFant>DISTRIBUIDORA MEIRELES</xFant><enderEmit><xLgr>Avenida Fernando Correa da Costa</xLgr><nro>5546</nro><xBairro>Centro</xBairro><cMun>5103403</cMun><xMun>Cuiaba</xMun><UF>MT</UF><CEP>78085700</CEP><cPais>1058</cPais><xPais>BRASIL</xPais></enderEmit><IE>133903095</IE><CRT>3</CRT></emit><det nItem=\"1\"><prod><cProd>58</cProd><cEAN>SEM GTIN</cEAN><xProd>NOTA FISCAL EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL</xProd><NCM>22041090</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>1.0000</qCom><vUnCom>44.9000000000</vUnCom><vProd>44.90</vProd><cEANTrib>SEM GTIN</cEANTrib><uTrib>UN</uTrib><qTrib>1.0000</qTrib><vUnTrib>44.9000000000</vUnTrib><indTot>1</indTot></prod><imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>44.90</vBC><pICMS>0.0000</pICMS><vICMS>0.00</vICMS></ICMS00></ICMS><PIS><PISOutr><CST>49</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>49</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>44.90</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.04</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.04</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>0.40</vCBS></gCBS></gIBSCBS></IBSCBS></imposto></det><total><ICMSTot><vBC>44.90</vBC><vICMS>0.00</vICMS><vICMSDeson>0.00</vICMSDeson><vFCP>0.00</vFCP><vBCST>0.00</vBCST><vST>0.00</vST><vFCPST>0.00</vFCPST><vFCPSTRet>0.00</vFCPSTRet><vProd>44.90</vProd><vFrete>0.00</vFrete><vSeg>0.00</vSeg><vDesc>0.00</vDesc><vII>0.00</vII><vIPI>0.00</vIPI><vIPIDevol>0.00</vIPIDevol><vPIS>0.00</vPIS><vCOFINS>0.00</vCOFINS><vOutro>0.00</vOutro><vNF>44.90</vNF></ICMSTot><IBSCBSTot><vBCIBSCBS>44.90</vBCIBSCBS><gIBS><gIBSUF><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSUF>0.04</vIBSUF></gIBSUF><gIBSMun><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.04</vIBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gIBS><gCBS><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vCBS>0.40</vCBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gCBS></IBSCBSTot></total><transp><modFrete>9</modFrete></transp><pag><detPag><indPag>0</indPag><tPag>04</tPag><vPag>44.90</vPag><card><tpIntegra>2</tpIntegra><CNPJ>04962772000165</CNPJ><tBand>02</tBand><cAut>290016</cAut><CNPJReceb>11995656000108</CNPJReceb></card></detPag></pag></infNFe><infNFeSupl><qrCode>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce?p=51261011995656000108650010000000041620005768|3|2</qrCode><urlChave>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce</urlChave></infNFeSupl><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"/><Reference URI=\"#NFe51261011995656000108650010000000041620005768\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"/><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"/><DigestValue>63QDq5hrrr3gqAMSGZtCAKls8Y8=</DigestValue></Reference></SignedInfo><SignatureValue>B7buRdv3OutwmoPcBwUDMFLfNi1slop0a/c+neVkcxdMPIANf4DiMKq8WDOGKP/71+Bz4Ngzjh/vTI/SlkmRxS9p0ziwVNSBwFSzbYSP1rPMLyJUlYYduPrnIXm1Jx+ERduVNGDd1vvDmmocWOyOMyr6N6OrcnDYZdqMnkmamHpGBesU5IGBP4fBJ+mZU9hKJL8V50XTd3cYZOJTAYdks/2d3wEGTCgY5T9rvweWE0wApn7iDg4mgkOJHz3WO99CftwD2aQ5DAMDKPZjTS8EZKFJY8Rf41ypLfsGSf5XhCFx08/yH2H+aevh0VFvxsR4yelerRmBxsCgcNqibOjhCg==</SignatureValue><KeyInfo><X509Data><X509Certificate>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</X509Certificate></X509Data></KeyInfo></Signature></NFe><protNFe versao=\"4.00\"><infProt Id=\"ID151260000380132\"><tpAmb>2</tpAmb><verAplic>4.00</verAplic><chNFe>51261011995656000108650010000000041620005768</chNFe><dhRecbto>2026-10-29T11:05:23-04:00</dhRecbto><nProt>151260000380132</nProt><digVal>63QDq5hrrr3gqAMSGZtCAKls8Y8=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>",
+      "xml_path": "cupom-fiscal/5/1/23/20261029110523.xml",
+      "chave_acesso": "51261011995656000108650010000000041620005768",
+      "protocolo": "151260000380132",
+      "status_sefaz": "autorizado"
+    }
+  },
+  {
+    "transacao_id": "e636f4bf-e1f3-42e8-8e12-10d8cc707648",
+    "data_hora": "2026-10-29T11:09:20.318676",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "15462894000109",
+    "cupom": "20261029110907",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 57,
+          "descricao": "ESPUMANTE SALTON BRUT 750ML",
+          "quantidade": 1.0,
+          "preco_unitario": 52.9
+        }
+      ],
+      "total": 52.9,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "290017",
+      "nsu_host": "999290017",
+      "autorizacao": "290017",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "136": "520650",
+        "1190": "9876",
+        "1002": "2904",
+        "2021": "520650******9876",
+        "2022": "2904",
+        "2090": "6",
+        "2091": "0",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "131": "00005",
+        "2362": "1",
+        "2364": "0",
+        "2421": "0",
+        "132": "20001",
+        "5074": "0",
+        "0": "1666295012",
+        "2333": "5",
+        "951": "02",
+        "952": "290017",
+        "2": "32",
+        "3": "05006000000;022489F260849EE358CF3D13DD19F2701809F10120314A5410002000000030036DAB61B5500FF9F3704CF7995079F36020128950500200080019A032610299C01009F02060000000052905F2A02098682021B809F1A0200769F03060000000000009F34030100025F3401009F6E07007600003231008407A0000000043060;",
+        "161": "0",
+        "100": "0100",
+        "101": "Cartao de Debito a Vista",
+        "102": "T.E.F.",
+        "123": "00",
+        "2010": "00",
+        "133": "290017",
+        "134": "999290017",
+        "135": "290017",
+        "105": "20261029110923",
+        "158": "05",
+        "156": "MASTERCARD DEBIT",
+        "157": "000000000000005",
+        "1": "102929001705;1;192.168.10.11"
+      },
+      "modalidade": "Cartao de Debito a Vista",
+      "bandeira": "MASTERCARD DEBIT",
+      "linhas_cupom": [
+        ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 52,90\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290017\\MU                      29/10/26 11:09\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290017\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": ".....S.O.F.T.W.A.R.E.E.X.P.R.E.S.S....\\SI                              Rede 5\\MU               Codigo transacao: 200\\LA               Codigo operacao: 2000\\DO                        Valor: 52,90\\.....S...I...M...U...L...A...D...O....\\SI                   NSU SiTef: 290017\\MU                      29/10/26 11:09\\LA                    ID PDV: ST000001\\DO             Estab.: 000000000000005\\.....S...I...M...U...L...A...D...O....\\SI                     Host: 999290017\\MU         Transacao Simulada Aprovada\\          SiTef from Fiserv\\",
+      "total_cobrado": 52.9,
+      "pix": false,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "024",
+    "cupom_fiscal": null
+  },
+  {
+    "transacao_id": "827cefdc-4b1d-41e9-a383-03329803edd7",
+    "data_hora": "2026-10-30T16:34:29.312043",
+    "status": "negada",
+    "cnpj_estabelecimento": "15462894000109",
+    "cupom": "20261030163423",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 1,
+          "descricao": "CERVEJA SKOL LATA 350ML",
+          "quantidade": 1.0,
+          "preco_unitario": 3.69
+        }
+      ],
+      "total": 3.69,
+      "metodo_pagamento_id": "4",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "",
+      "nsu_host": "",
+      "autorizacao": "",
+      "documento_pix": "",
+      "campos_sitef": {
+        "4100": "TCP:C:111"
+      },
+      "modalidade": "",
+      "bandeira": "",
+      "linhas_cupom": [
+        "VALOR: R$ 3,69"
+      ],
+      "cupom_bruto": "VALOR: R$ 3,69",
+      "total_cobrado": 3.69,
+      "pix": false,
+      "resultado_codigo": -5
+    }
+  },
+  {
+    "transacao_id": "f7796b15-945a-47d9-9ff7-35fddd7b5bf7",
+    "data_hora": "2026-11-05T14:05:23.607042",
+    "status": "aprovada",
+    "cnpj_estabelecimento": "15462894000109",
+    "cupom": "20261105140418",
+    "contexto_venda": {
+      "itens": [
+        {
+          "produto_id": 59,
+          "descricao": "REFRIGERANTE COCA-COLA LATA 350ML",
+          "quantidade": 3.0,
+          "preco_unitario": 3.99
+        },
+        {
+          "produto_id": 50,
+          "descricao": "CACHACA 51 965ML",
+          "quantidade": 2.0,
+          "preco_unitario": 14.9
+        }
+      ],
+      "total": 41.77,
+      "metodo_pagamento_id": "17",
+      "id_terminal": null
+    },
+    "pagamento_sitef": {
+      "nsu_sitef": "050010",
+      "nsu_host": "00000000000010050010",
+      "autorizacao": "",
+      "documento_pix": "000010050010",
+      "campos_sitef": {
+        "4100": "TCP:C:113",
+        "0": "633459183",
+        "106": "60110024",
+        "107": "Pix",
+        "131": "00271",
+        "4249": "12345678908765432345687888888888",
+        "2623": "000000000000000",
+        "2620": "111111111122222222223333333333444444444455555555556666666666",
+        "545": "02",
+        "546": "02",
+        "108": "00000",
+        "109": "50",
+        "505": "00",
+        "951": "99",
+        "950": "11223344556677",
+        "953": "999",
+        "949": "2",
+        "952": "000010050010",
+        "800": "047AE4E0DD8E1F205E961990FE064EB91B963943",
+        "2": "220",
+        "161": "0",
+        "100": "9999",
+        "101": "Carteira Digital",
+        "102": "Carteira Digital",
+        "123": "00",
+        "134": "00000000000010050010",
+        "4077": "000010050010",
+        "2010": "00",
+        "133": "050010",
+        "105": "20261105140431",
+        "158": "ER",
+        "156": "Pix             ",
+        "157": "000000000000000",
+        "1": "1105050010ER;1;192.168.10.99"
+      },
+      "modalidade": "Carteira Digital",
+      "bandeira": "Pix             ",
+      "linhas_cupom": [
+        "X SIMULACAO\\X 000000000000000\\E 2a VIA - ESTABELECIMENTO\\X\\X DOCUMENTO = 000010050010\\          SiTef from Fiserv\\"
+      ],
+      "cupom_bruto": "X SIMULACAO\\X 000000000000000\\E 2a VIA - ESTABELECIMENTO\\X\\X DOCUMENTO = 000010050010\\          SiTef from Fiserv\\",
+      "total_cobrado": 41.77,
+      "pix": true,
+      "resultado_codigo": 0
+    },
+    "confirmado": true,
+    "impressao_ok": true,
+    "xml_emitido": true,
+    "codigo_senha": "029",
+    "cupom_fiscal": {
+      "empresa": {
+        "id": 1,
+        "razao_social": "R. OLIVEIRA MEIRELES LTDA",
+        "fantasia": "DISTRIBUIDORA MEIRELES",
+        "cnpj": "11995656000108",
+        "ie": "13.390.309-5",
+        "crt": "3"
+      },
+      "itens": [
+        {
+          "id_seq": 1,
+          "id_produto": 59,
+          "descproduto": "REFRIGERANTE COCA-COLA LATA 350ML",
+          "unidade": "UN",
+          "codigo_ncm": "22021000",
+          "cfop": "5102",
+          "quantidade": 3,
+          "vlr_unitario": 3.99,
+          "vlr_desconto": 0,
+          "vlr_total": 11.97,
+          "tributos": {
+            "csosn": null,
+            "cst_icms": "00",
+            "aliquota_icms": 0,
+            "reducao_bc": 0,
+            "base_icms": 11.97,
+            "vlr_icms": 0,
+            "cst_pis": "49",
+            "aliquota_pis": 0,
+            "base_pis": 0,
+            "vlr_pis": 0,
+            "cst_cofins": "49",
+            "aliquota_cofins": 0,
+            "base_cofins": 0,
+            "vlr_cofins": 0,
+            "cst_ipi": "99",
+            "aliquota_ipi": 0,
+            "base_ipi": 0,
+            "vlr_ipi": 0,
+            "base_ii": 0,
+            "vlr_ii": 0,
+            "cst_cbsibs": "000",
+            "cclasstrib": "000001",
+            "base_cbsibs": 11.97,
+            "aliquota_ibsuf": 0.1,
+            "vlr_ibsuf": 0.01,
+            "aliquota_ibsmun": 0,
+            "vlr_ibsmun": 0,
+            "aliquota_cbs": 0.9,
+            "vlr_cbs": 0.11
+          }
+        },
+        {
+          "id_seq": 2,
+          "id_produto": 50,
+          "descproduto": "CACHACA 51 965ML",
+          "unidade": "UN",
+          "codigo_ncm": "22084000",
+          "cfop": "5102",
+          "quantidade": 2,
+          "vlr_unitario": 14.9,
+          "vlr_desconto": 0,
+          "vlr_total": 29.8,
+          "tributos": {
+            "csosn": null,
+            "cst_icms": "00",
+            "aliquota_icms": 0,
+            "reducao_bc": 0,
+            "base_icms": 29.8,
+            "vlr_icms": 0,
+            "cst_pis": "49",
+            "aliquota_pis": 0,
+            "base_pis": 0,
+            "vlr_pis": 0,
+            "cst_cofins": "49",
+            "aliquota_cofins": 0,
+            "base_cofins": 0,
+            "vlr_cofins": 0,
+            "cst_ipi": "99",
+            "aliquota_ipi": 0,
+            "base_ipi": 0,
+            "vlr_ipi": 0,
+            "base_ii": 0,
+            "vlr_ii": 0,
+            "cst_cbsibs": "000",
+            "cclasstrib": "000001",
+            "base_cbsibs": 29.8,
+            "aliquota_ibsuf": 0.1,
+            "vlr_ibsuf": 0.03,
+            "aliquota_ibsmun": 0,
+            "vlr_ibsmun": 0,
+            "aliquota_cbs": 0.9,
+            "vlr_cbs": 0.27
+          }
+        }
+      ],
+      "totais": {
+        "vlr_total_produto": 41.77,
+        "vlr_desconto": 0,
+        "vlr_liquido": 41.77,
+        "vlr_icms": 0,
+        "vlr_pis": 0,
+        "vlr_cofins": 0,
+        "vlr_ipi": 0,
+        "vlr_ii": 0
+      },
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><nfeProc versao=\"4.00\" xmlns=\"http://www.portalfiscal.inf.br/nfe\"><NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe versao=\"4.00\" Id=\"NFe51261111995656000108650010000000071195104069\"><ide><cUF>51</cUF><cNF>19510406</cNF><natOp>VENDA AO CONSUMIDOR</natOp><mod>65</mod><serie>1</serie><nNF>7</nNF><dhEmi>2026-11-05T14:05:24-04:00</dhEmi><tpNF>1</tpNF><idDest>1</idDest><cMunFG>5103403</cMunFG><tpImp>4</tpImp><tpEmis>1</tpEmis><cDV>9</cDV><tpAmb>2</tpAmb><finNFe>1</finNFe><indFinal>1</indFinal><indPres>1</indPres><indIntermed>0</indIntermed><procEmi>0</procEmi><verProc>1.0.0</verProc></ide><emit><CNPJ>11995656000108</CNPJ><xNome>R. OLIVEIRA MEIRELES LTDA</xNome><xFant>DISTRIBUIDORA MEIRELES</xFant><enderEmit><xLgr>Avenida Fernando Correa da Costa</xLgr><nro>5546</nro><xBairro>Centro</xBairro><cMun>5103403</cMun><xMun>Cuiaba</xMun><UF>MT</UF><CEP>78085700</CEP><cPais>1058</cPais><xPais>BRASIL</xPais></enderEmit><IE>133903095</IE><CRT>3</CRT></emit><det nItem=\"1\"><prod><cProd>59</cProd><cEAN>SEM GTIN</cEAN><xProd>NOTA FISCAL EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL</xProd><NCM>22021000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>3.0000</qCom><vUnCom>3.9900000000</vUnCom><vProd>11.97</vProd><cEANTrib>SEM GTIN</cEANTrib><uTrib>UN</uTrib><qTrib>3.0000</qTrib><vUnTrib>3.9900000000</vUnTrib><indTot>1</indTot></prod><imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>11.97</vBC><pICMS>0.0000</pICMS><vICMS>0.00</vICMS></ICMS00></ICMS><PIS><PISOutr><CST>49</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>49</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>11.97</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.01</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.01</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>0.11</vCBS></gCBS></gIBSCBS></IBSCBS></imposto></det><det nItem=\"2\"><prod><cProd>50</cProd><cEAN>SEM GTIN</cEAN><xProd>CACHACA 51 965ML</xProd><NCM>22084000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>2.0000</qCom><vUnCom>14.9000000000</vUnCom><vProd>29.80</vProd><cEANTrib>SEM GTIN</cEANTrib><uTrib>UN</uTrib><qTrib>2.0000</qTrib><vUnTrib>14.9000000000</vUnTrib><indTot>1</indTot></prod><imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>29.80</vBC><pICMS>0.0000</pICMS><vICMS>0.00</vICMS></ICMS00></ICMS><PIS><PISOutr><CST>49</CST><vBC>0.00</vBC><pPIS>0.0000</pPIS><vPIS>0.00</vPIS></PISOutr></PIS><COFINS><COFINSOutr><CST>49</CST><vBC>0.00</vBC><pCOFINS>0.0000</pCOFINS><vCOFINS>0.00</vCOFINS></COFINSOutr></COFINS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>29.80</vBC><gIBSUF><pIBSUF>0.1000</pIBSUF><vIBSUF>0.03</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.0000</pIBSMun><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.03</vIBS><gCBS><pCBS>0.9000</pCBS><vCBS>0.27</vCBS></gCBS></gIBSCBS></IBSCBS></imposto></det><total><ICMSTot><vBC>41.77</vBC><vICMS>0.00</vICMS><vICMSDeson>0.00</vICMSDeson><vFCP>0.00</vFCP><vBCST>0.00</vBCST><vST>0.00</vST><vFCPST>0.00</vFCPST><vFCPSTRet>0.00</vFCPSTRet><vProd>41.77</vProd><vFrete>0.00</vFrete><vSeg>0.00</vSeg><vDesc>0.00</vDesc><vII>0.00</vII><vIPI>0.00</vIPI><vIPIDevol>0.00</vIPIDevol><vPIS>0.00</vPIS><vCOFINS>0.00</vCOFINS><vOutro>0.00</vOutro><vNF>41.77</vNF></ICMSTot><IBSCBSTot><vBCIBSCBS>41.77</vBCIBSCBS><gIBS><gIBSUF><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSUF>0.04</vIBSUF></gIBSUF><gIBSMun><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vIBSMun>0.00</vIBSMun></gIBSMun><vIBS>0.04</vIBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gIBS><gCBS><vDif>0.00</vDif><vDevTrib>0.00</vDevTrib><vCBS>0.38</vCBS><vCredPres>0.00</vCredPres><vCredPresCondSus>0.00</vCredPresCondSus></gCBS></IBSCBSTot></total><transp><modFrete>9</modFrete></transp><pag><detPag><indPag>0</indPag><tPag>17</tPag><vPag>41.77</vPag><card><tpIntegra>2</tpIntegra><CNPJ>04962772000165</CNPJ><cAut>000010050010</cAut><CNPJReceb>11995656000108</CNPJReceb></card></detPag></pag></infNFe><infNFeSupl><qrCode>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce?p=51261111995656000108650010000000071195104069|3|2</qrCode><urlChave>http://homologacao.sefaz.mt.gov.br/nfce/consultanfce</urlChave></infNFeSupl><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"/><Reference URI=\"#NFe51261111995656000108650010000000071195104069\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"/><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"/></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"/><DigestValue>zHxSBUcCF6jkHLnq57IsGCdto2Y=</DigestValue></Reference></SignedInfo><SignatureValue>M/tN8X4JcIuKhT4QxCsvpOxTwkiisaP8303v7u1/kx97da/qpPLWsus+6n2mZweCFnkpf/X68uN6mR+EFoSbll+W3ujo833CIKyZHhfOC0fisekwhUgXkpqtwmCp7Kg732o7pwArVFaa2lDeZSadLqTHPxuirJyTJgggz8Jq4PG3GIJYoKUddqWMTAlrh9R8WbT+1DseP8hDgd9huTpiu12erUp8ZvueSS2K6RpAIFf4utJG66X0axBmkdJ8cxryXIRDehi5NNnfpY6o9JuBUPVNESIPywKr+uriVCnro1d4zK/NGW24AWvJg/aDsk735jxTIz4pzBvl8nJZPafvPg==</SignatureValue><KeyInfo><X509Data><X509Certificate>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</X509Certificate></X509Data></KeyInfo></Signature></NFe><protNFe versao=\"4.00\"><infProt Id=\"ID151260000381698\"><tpAmb>2</tpAmb><verAplic>4.00</verAplic><chNFe>51261111995656000108650010000000071195104069</chNFe><dhRecbto>2026-11-05T14:05:25-04:00</dhRecbto><nProt>151260000381698</nProt><digVal>zHxSBUcCF6jkHLnq57IsGCdto2Y=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>",
+      "xml_path": "cupom-fiscal/5/1/29/20261105140525.xml",
+      "chave_acesso": "51261111995656000108650010000000071195104069",
+      "protocolo": "151260000381698",
+      "status_sefaz": "autorizado"
+    }
   }
 ]

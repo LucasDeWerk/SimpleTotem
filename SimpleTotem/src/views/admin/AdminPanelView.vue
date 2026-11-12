@@ -138,6 +138,14 @@
           </div>
 
           <div class="tls-info">
+            <h4>Conta SimpleSfique</h4>
+            <p class="tls-hint">Desloga da conta e do terminal. O totem volta para a tela inicial de configuração.</p>
+            <button class="btn-secondary" type="button" @click="deslogarConta" :disabled="deslogando">
+              {{ deslogando ? 'Deslogando...' : 'Deslogar da conta' }}
+            </button>
+          </div>
+
+          <div class="tls-info">
             <h4>TLS Fiserv</h4>
             <p><strong>Status:</strong> {{ tlsStatus.configurado ? 'Configurado' : 'Não configurado' }}</p>
             <p v-if="tlsStatus.configurado"><strong>Token de Registro:</strong> {{ tlsStatus.token_mascarado }}</p>
@@ -171,6 +179,8 @@ import { useDeviceStore } from '@/stores/device'
 import { useAdminStore } from '@/stores/admin'
 import { useCompanyStore } from '@/stores/company'
 import { useSettingsStore } from '@/stores/settings'
+import { useSimpleSfiqueStore } from '@/stores/simplesfique'
+import { useCartStore } from '@/stores/cart'
 import PeripheralsConfigPanel from '@/components/admin/PeripheralsConfigPanel.vue'
 import TicketValidarPanel from '@/components/admin/TicketValidarPanel.vue'
 import CancelamentoPanel from '@/components/admin/CancelamentoPanel.vue'
@@ -183,6 +193,8 @@ const device = useDeviceStore()
 const admin = useAdminStore()
 const company = useCompanyStore()
 const settings = useSettingsStore()
+const sfique = useSimpleSfiqueStore()
+const cart = useCartStore()
 
 const ADMIN_SECTIONS = new Set(['peripherals', 'cancelamento', 'tickets', 'fiserv', 'config'])
 
@@ -254,6 +266,25 @@ async function testarConexao() {
     configMessageType.value = 'error'
   } finally {
     testandoConexao.value = false
+  }
+}
+
+const deslogando = ref(false)
+
+async function deslogarConta() {
+  if (!window.confirm('Deslogar da conta SimpleSfique? O totem voltará para a configuração inicial.')) return
+  deslogando.value = true
+  try {
+    await sfique.deslogar()
+    cart.clearCart()
+    company.reset()
+    admin.logout()
+    router.push({ name: 'totem-login' })
+  } catch (err) {
+    configMessage.value = err.message || 'Falha ao deslogar'
+    configMessageType.value = 'error'
+  } finally {
+    deslogando.value = false
   }
 }
 

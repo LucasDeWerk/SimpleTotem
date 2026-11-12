@@ -33,6 +33,15 @@ class BalancaTara(BaseModel):
     tara_g: int
 
 
+# ── Mídia (vídeos do modo de espera) ──────────────────────────────────────────
+
+class VideoOut(BaseModel):
+    id: str
+    nome: str
+    url: str  # URL pública do vídeo (tocada direto pelo <video>)
+    tamanho_bytes: Optional[int] = None
+
+
 # ── Hardware (psutil) ─────────────────────────────────────────────────────────
 
 class CPUInfo(BaseModel):

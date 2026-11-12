@@ -13,7 +13,7 @@ from core.database import get_db
 from core.security import get_current_admin
 from models.orm import Empresa
 from models.schemas import IniciarFuncaoAdminRequest, ResponderPromptRequest
-from services import sitef_service
+from services import api_session, sitef_service
 
 logger = logging.getLogger(__name__)
 
@@ -31,7 +31,7 @@ def iniciar_funcao_admin(
     # frontend informá-lo.
     cnpj_estabelecimento = body.cnpj_estabelecimento
     if not cnpj_estabelecimento:
-        empresa = db.query(Empresa).first()
+        empresa = api_session.empresa_atual(db)
         cnpj_estabelecimento = (empresa.cpf_cnpj or "") if empresa else ""
 
     try:

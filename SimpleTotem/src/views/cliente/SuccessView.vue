@@ -117,16 +117,10 @@ const printerUnavailable = ref(false)
 const order = computed(() => payment.completedOrder)
 const tx = computed(() => payment.transactionResult)
 
-// Impressão do comprovante é OBRIGATÓRIA: o cliente não escolhe. Só não há o
+// Impressão do cupom TEF é OBRIGATÓRIA: o cliente não escolhe. Só não há o
 // que imprimir se faltar impressora ou se a transação não trouxe nenhum dado.
 const podeImprimirComprovante = computed(() =>
-  Boolean(window.electronAPI?.printer) && Boolean(
-    tx.value?.cupom_bruto ||
-    tx.value?.linhas_cupom?.some(b => String(b).length > 0) ||
-    tx.value?.cupom_bruto_cliente ||
-    tx.value?.linhas_cupom_cliente?.some(b => String(b).length > 0) ||
-    tx.value?.nsu_sitef
-  )
+  Boolean(window.electronAPI?.printer) && buildMinimalTxLines().length > 3
 )
 
 const orderNumber = computed(() => {
@@ -183,10 +177,16 @@ onMounted(async () => {
     await _confirmarSiTef(true)
   }
 
-  // NFC-e emitida pela venda: imprime o cupom fiscal com o QR de consulta
-  if (cupomEmitido.value && window.electronAPI?.printer) {
-    const r = await printCupomFiscal(tx.value.cupom_fiscal, { cpf: payment.clienteCpf })
-    if (!r.success) console.warn('[SuccessView] Falha ao imprimir cupom fiscal:', r.message)
+  if (window.electronAPI?.printer) {
+    if (cupomEmitido.value) {
+      // NFC-e emitida pela venda: imprime o cupom fiscal com o QR de consulta
+      const r = await printCupomFiscal(tx.value.cupom_fiscal, { cpf: payment.clienteCpf })
+      if (!r.success) console.warn('[SuccessView] Falha ao imprimir cupom fiscal:', r.message)
+    } else if (order.value?.items?.length) {
+      // Sem emissão fiscal: comprovante do pedido marcado como SEM VALOR FISCAL
+      const r = await printComplete(buildOrderData({ semValorFiscal: true }))
+      if (!r.success) console.warn('[SuccessView] Falha ao imprimir cupom sem valor fiscal:', r.message)
+    }
   }
 
   // Tickets de produção por produto (ex.: cozinha) — independem do comprovante do cliente
@@ -250,6 +250,38 @@ async function _confirmarSiTef(impressaoOk) {
   }
 }
 
+function buildOrderData({ semValorFiscal = false } = {}) {
+  return {
+    company: {
+      name: empresaInfo.value?.nome_fantasia || empresaInfo.value?.razao_social || 'SIMPLETOTEM',
+      cnpj: empresaInfo.value?.cpf_cnpj || '',
+    },
+    orderNumber: orderNumber.value,
+    date: new Date().toLocaleString('pt-BR'),
+    modoConsumo: order.value.modoConsumo,
+    semValorFiscal,
+    items: order.value.items.map(item => ({
+      name: item.name,
+      quantity: item.quantity,
+      unitPrice: item.unitPrice,
+      pesavel: item.pesavel,
+    })),
+    subtotal: order.value.subtotal,
+    discount: order.value.discount,
+    total: order.value.total,
+    paymentMethod: order.value.paymentMethod || '—',
+    pickupCode: codigoSenha.value || authCode.value,
+    modalidade: modalidade.value,
+    bandeira: bandeira.value,
+    autorizacao: authCode.value,
+    documentoPix: documentoPix.value,
+    nsuSitef: nsuSitef.value,
+    nsuHost: nsuHost.value,
+  }
+}
+
+// Cupom TEF com os dados da transação (modalidade, NSU, autorização, PIX, total).
+// As vias bruta da loja/cliente da Fiserv (TC 121/122) não são mais impressas.
 async function printReceipt() {
   try {
     if (!window.electronAPI?.printer) {
@@ -257,101 +289,16 @@ async function printReceipt() {
       return false
     }
 
-    // 1) Cupom TEF bruto — exatamente como a Fiserv/SiTef enviou (TC 121/122).
-    //    Exigência Fiserv: imprimir as DUAS vias fisicamente (loja e cliente),
-    //    cada uma como seu próprio job de impressão/corte.
-    const viaLoja = tx.value?.cupom_bruto ? [tx.value.cupom_bruto] : (tx.value?.linhas_cupom || [])
-    const viaCliente = tx.value?.cupom_bruto_cliente ? [tx.value.cupom_bruto_cliente] : (tx.value?.linhas_cupom_cliente || [])
-    const temViaLoja = viaLoja.some(b => String(b).length > 0)
-    const temViaCliente = viaCliente.some(b => String(b).length > 0)
-
-    if (temViaLoja || temViaCliente) {
-      if (!temViaLoja || !temViaCliente) {
-        console.warn('[SuccessView] Só a via', temViaLoja ? 'loja' : 'cliente', 'veio da CliSiTef — a outra não será impressa.')
-      }
-
-      if (temViaLoja) {
-        console.log('[SuccessView] Imprimindo cupom TEF (via loja):', viaLoja.join('').length, 'chars')
-        const resultLoja = await printLines(viaLoja, { cut: true, cupomFiserv: true })
-        if (!resultLoja.success) {
-          printError.value = resultLoja.message || lang.t.printError
-          return false
-        }
-      }
-
-      if (temViaCliente) {
-        console.log('[SuccessView] Imprimindo cupom TEF (via cliente):', viaCliente.join('').length, 'chars')
-        const resultCliente = await printLines(viaCliente, { cut: true, cupomFiserv: true })
-        if (!resultCliente.success) {
-          printError.value = resultCliente.message || lang.t.printError
-          return false
-        }
-      }
-
-      printSuccess.value = true
-
-      // NSU/autorização/modalidade/documento PIX vêm de outros tipoCampos
-      // (133/134/135/4077), não do texto do cupom bruto (121/122) — sem isso,
-      // esses dados reais da Fiserv nunca chegavam ao papel (só apareciam na
-      // tela). Bloco separado, não altera o texto bruto acima.
-      const dadosComplementares = buildMinimalTxLines()
-      if (dadosComplementares.length > 3) {
-        const resultComplementar = await printLines(dadosComplementares, { cut: true })
-        if (!resultComplementar.success) {
-          console.warn('[SuccessView] Falha ao imprimir dados complementares da Fiserv:', resultComplementar.message)
-        }
-      }
-
-      return true
-    }
-
-    // 2) Recibo do pedido (itens + total)
-    if (order.value?.items?.length) {
-      const orderData = {
-        company: {
-          name: empresaInfo.value?.nome_fantasia || empresaInfo.value?.razao_social || 'SIMPLETOTEM',
-          cnpj: empresaInfo.value?.cpf_cnpj || '',
-        },
-        orderNumber: orderNumber.value,
-        date: new Date().toLocaleString('pt-BR'),
-        modoConsumo: order.value.modoConsumo,
-        items: order.value.items.map(item => ({
-          name: item.name,
-          quantity: item.quantity,
-          unitPrice: item.unitPrice,
-          pesavel: item.pesavel,
-        })),
-        subtotal: order.value.subtotal,
-        discount: order.value.discount,
-        total: order.value.total,
-        paymentMethod: order.value.paymentMethod || '—',
-        pickupCode: codigoSenha.value || authCode.value,
-        modalidade: modalidade.value,
-        bandeira: bandeira.value,
-        autorizacao: authCode.value,
-        documentoPix: documentoPix.value,
-        nsuSitef: nsuSitef.value,
-        nsuHost: nsuHost.value,
-      }
-      console.log('[SuccessView] Imprimindo recibo do pedido')
-      const result = await printComplete(orderData)
-      if (result.success) { printSuccess.value = true; return true }
-      printError.value = result.message || lang.t.printError
+    const linhas = buildMinimalTxLines()
+    if (linhas.length <= 3) {
+      printError.value = 'Sem dados para impressão'
+      console.warn('[SuccessView] Nada para imprimir — tx:', tx.value)
       return false
     }
 
-    // 3) Comprovante mínimo com dados da transação
-    const minimal = buildMinimalTxLines()
-    if (minimal.length > 3) {
-      console.log('[SuccessView] Imprimindo comprovante mínimo TEF')
-      const result = await printLines(minimal, { cut: true })
-      if (result.success) { printSuccess.value = true; return true }
-      printError.value = result.message || lang.t.printError
-      return false
-    }
-
-    printError.value = 'Sem dados para impressão'
-    console.warn('[SuccessView] Nada para imprimir — tx:', tx.value, 'order:', order.value)
+    const result = await printLines(linhas, { cut: true })
+    if (result.success) { printSuccess.value = true; return true }
+    printError.value = result.message || lang.t.printError
     return false
   } catch (error) {
     printError.value = error.message || lang.t.printError
