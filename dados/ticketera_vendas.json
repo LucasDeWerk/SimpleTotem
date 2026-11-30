@@ -1302,5 +1302,173 @@
       },
       "aviso_fiscal": null
     }
+  },
+  "acf4808f-2b3c-4040-9c65-4c4287ea2b22": {
+    "estado": "ok",
+    "inicio": "2026-11-15T13:21:30.204093+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 1,
+        "codigo_senha": "001",
+        "status": "pago",
+        "total": 115.99
+      },
+      "tickets": [
+        {
+          "id": "68f80aee-a19d-469e-8290-ee41e39c8567",
+          "id_produto": 1,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": "O débito da venda (R$ 115,99) não foi lançado: a empresa não tem a conta corrente das vendas configurada nos parâmetros de recebimento. A conta a receber ficou em aberto."
+    }
+  },
+  "0a87e37b-11f3-45f6-8922-854f2e1db05e": {
+    "estado": "ok",
+    "inicio": "2026-11-15T13:41:13.755066+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 2,
+        "codigo_senha": "002",
+        "status": "pago",
+        "total": 69.99
+      },
+      "tickets": [
+        {
+          "id": "ff9ca499-8a25-4885-bb7d-b79ea27dbdfd",
+          "id_produto": 2,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": "O Pix da venda (R$ 69,99) não foi lançado: a empresa não tem a conta corrente das vendas configurada nos parâmetros de recebimento. A conta a receber ficou em aberto."
+    }
+  },
+  "72d36041-bdfc-4dcd-b289-f6f290e252fb": {
+    "estado": "ok",
+    "inicio": "2026-11-15T13:42:16.901795+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 3,
+        "codigo_senha": "003",
+        "status": "pago",
+        "total": 69.99
+      },
+      "tickets": [
+        {
+          "id": "9889e71f-9380-4e76-b27b-04b243b55478",
+          "id_produto": 2,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": null
+    }
+  },
+  "f200b997-3be8-49d7-9d04-f7df4e12de26": {
+    "estado": "ok",
+    "inicio": "2026-11-15T14:34:46.134511+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 4,
+        "codigo_senha": "004",
+        "status": "pago",
+        "total": 62.99
+      },
+      "tickets": [
+        {
+          "id": "3ea81a34-c7dc-48b8-af7c-e641e6f72b28",
+          "id_produto": 7,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": null
+    }
+  },
+  "de35133f-5843-4b6f-b85d-4193c1a3439e": {
+    "estado": "ok",
+    "inicio": "2026-11-15T14:37:02.716127+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 5,
+        "codigo_senha": "005",
+        "status": "pago",
+        "total": 67.99
+      },
+      "tickets": [
+        {
+          "id": "83d902a0-64b5-4f8d-97c3-e887d99157c2",
+          "id_produto": 3,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": null
+    }
+  },
+  "bbe8b214-7b85-4979-bed9-94614b353dee": {
+    "estado": "ok",
+    "inicio": "2026-11-15T14:38:26.802593+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 6,
+        "codigo_senha": "006",
+        "status": "pago",
+        "total": 67.99
+      },
+      "tickets": [
+        {
+          "id": "40c0fe01-ceda-4748-8f8e-ba150672a1fb",
+          "id_produto": 3,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": null
+    }
+  },
+  "c4633b14-ac32-4e25-a6ed-53dd52df71a7": {
+    "estado": "ok",
+    "inicio": "2026-11-15T14:49:22.588073+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 7,
+        "codigo_senha": "007",
+        "status": "pago",
+        "total": 82.99
+      },
+      "tickets": [
+        {
+          "id": "9699a77b-00a5-4618-9ab4-4540649a52ee",
+          "id_produto": 4,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": null
+    }
+  },
+  "f533171c-5d0a-42e3-bc36-3dadb269350e": {
+    "estado": "ok",
+    "inicio": "2026-11-15T15:04:47.327188+00:00",
+    "resposta": {
+      "pedido": {
+        "id": 8,
+        "codigo_senha": "008",
+        "status": "pago",
+        "total": 62.99
+      },
+      "tickets": [
+        {
+          "id": "0b565ba5-6970-47c8-9af0-611bf4b1ceba",
+          "id_produto": 7,
+          "tipo_ticket": "A",
+          "quantidade": "1.000"
+        }
+      ],
+      "aviso_financeiro": null
+    }
   }
 }
